@@ -1,0 +1,97 @@
+@media screen and (min-width: 358px) {
+  .Header {
+    width: 100%;
+    height: 80px;
+
+    position: fixed;
+    top: 0;
+    z-index: 5;
+    overflow: hidden;
+  }
+
+  /*-- Header Container --*/
+  .Header aside {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+  }
+
+  /*-- Header Image Logo --*/
+  .Header_Container_Image {
+    width: 50%;
+    height: 100%;
+  }
+
+  .Header_Container_Image figure {
+    width: 70%;
+    height: 90px;
+
+    padding: 0;
+    margin: 0;
+  }
+
+  .Header_Container_Image figure img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+  }
+
+  /*-- Header Menu Burger --*/
+  .Header_Container_burger {
+    width: 30%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .Header_Container_burger nav {
+    width: 45px;
+    height: 45px;
+
+    border: 1px solid white;
+  }
+
+  /*-- Header Icon Burger --*/
+  .Header_Icon_burger {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+    margin: 0;
+
+    cursor: pointer;
+  }
+
+  .Header_Icon_burger:nth-child(1) {
+    font-size: 2.2rem;
+  }
+
+  /*-- Header icon Close --*/
+  .Header_Icon_Close {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+    margin: 0;
+
+    cursor: pointer;
+  }
+
+  .Header_Icon_Close:nth-child(1) {
+    font-size: 2.2rem;
+  }
+}
