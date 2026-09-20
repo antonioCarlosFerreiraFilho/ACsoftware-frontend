@@ -4,12 +4,18 @@ import styles from "./Header.module.css";
 import { useEffect, useRef, useState } from "react";
 import { IoMdClose } from "react-icons/io";
 import { IoMenuSharp } from "react-icons/io5";
+// Components
+import MenuBox from "../MenuBox/MenuBox";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   function closeORopen() {
     setMenuOpen((prev) => !prev);
+  }
+
+  function closeMenu() {
+    setMenuOpen(false);
   }
 
   return (
@@ -34,6 +40,7 @@ const Header = () => {
           </nav>
         </article>
       </aside>
+      <MenuBox typeMenu={menuOpen} closeMenu={closeMenu} />
     </header>
   );
 };

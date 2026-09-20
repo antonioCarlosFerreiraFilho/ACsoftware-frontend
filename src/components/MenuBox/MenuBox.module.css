@@ -1,0 +1,75 @@
+@media screen and (min-width: 358px) {
+  .MenuBox {
+    width: 80%;
+    height: 0px;
+
+    padding: 0;
+    margin: 0;
+  }
+
+  .MenuBox ul {
+    background-color: rgb(255, 255, 255);
+
+    visibility: hidden;
+    width: 100%;
+    height: 0px;
+
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+    transform: translateY(-10px);
+    transition:
+      height 600ms ease-in-out,
+      opacity 300ms ease-in-out,
+      transform 600ms ease-in-out,
+      visibility 0s linear 600ms;
+  }
+
+  .MenuBox ul.active {
+    height: 210px;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition:
+      height 600ms ease-in-out,
+      opacity 300ms ease-in-out,
+      transform 600ms ease-in-out,
+      visibility 0s linear 0s;
+  }
+
+  .MenuBox ul li {
+    box-sizing: border-box;
+    padding: 0.5rem;
+    margin: 0;
+    border-bottom: 2px solid rgb(239, 233, 233);
+  }
+
+  .MenuBox ul li:first-child {
+    margin: 0;
+  }
+
+  .MenuBox ul li:last-child {
+    border: none;
+  }
+
+  .MenuBox ul li a {
+    color: rgb(110, 109, 109);
+
+    font-size: 1rem;
+    font-family: "Russo One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-decoration: none;
+
+    padding: 0;
+    margin: 0;
+  }
+}
