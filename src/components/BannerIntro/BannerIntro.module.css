@@ -27,11 +27,13 @@
   .Banner nav {
     width: 100vw;
     height: 100vh;
+    max-height: 900px;
   }
 
   .Banner figure {
     width: 100%;
     height: 100vh;
+    max-height: 900px;
 
     position: absolute;
     inset: 0;
@@ -157,6 +159,18 @@
   /*-- Banner Title --*/
   .Banner_box_Title {
     max-width: 500px;
+  }
+
+  /*-- Banner Text --*/
+  .Banner_box_Text {
+    max-width: 450px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  /*-- Banner Title --*/
+  .Banner_box_Title {
+    max-width: 450px;
   }
 
   /*-- Banner Text --*/

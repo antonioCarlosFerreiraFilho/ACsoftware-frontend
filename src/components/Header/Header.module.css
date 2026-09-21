@@ -10,11 +10,27 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.75) 0%,
+      rgba(0, 0, 0, 0.3) 45%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+
+  /*-- Box Container MenuBox --*/
+  .Header span {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
   }
 
   /*-- Header Container --*/
   .Header aside {
     width: 100%;
+    max-width: 1000px;
     height: 100%;
 
     display: flex;
@@ -96,5 +112,60 @@
 
   .Header_Icon_Close:nth-child(1) {
     font-size: 2rem;
+  }
+
+  /*-- Header descktop --*/
+  .Header_Container_burger_links {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  /*-- Box Container MenuBox --*/
+  .Header span {
+    display: none;
+  }
+
+  /*-- Header Menu Burger --*/
+  .Header_Container_burger_icons {
+    display: none;
+  }
+
+  /*-- Header Image Logo --*/
+  .Header_Container_Image {
+    width: 30%;
+  }
+
+  /*-- Header Menu Burger --*/
+  .Header_Container_burger {
+    width: 50%;
+  }
+
+  /*-- Header descktop --*/
+  .Header_Container_burger_links {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+  }
+
+  .Header_Container_burger_links li a {
+    color: white;
+
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-family: "Signika", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    text-decoration: none;
+
+    cursor: pointer;
   }
 }

@@ -4,6 +4,7 @@ import styles from "./Header.module.css";
 import { useEffect, useRef, useState } from "react";
 import { IoMdClose } from "react-icons/io";
 import { IoMenuSharp } from "react-icons/io5";
+import { NavLink } from "react-router-dom";
 // Components
 import MenuBox from "../MenuBox/MenuBox";
 
@@ -27,7 +28,10 @@ const Header = () => {
           </figure>
         </article>
         <article className={styles.Header_Container_burger}>
-          <nav onClick={closeORopen}>
+          <nav
+            className={styles.Header_Container_burger_icons}
+            onClick={closeORopen}
+          >
             {menuOpen ? (
               <i className={styles.Header_Icon_Close}>
                 <IoMdClose />
@@ -38,9 +42,25 @@ const Header = () => {
               </i>
             )}
           </nav>
+          <ul className={styles.Header_Container_burger_links}>
+            <li>
+              <NavLink to="/#">Ìnicio</NavLink>
+            </li>
+            <li>
+              <NavLink>Sobre</NavLink>
+            </li>
+            <li>
+              <NavLink>Blog</NavLink>
+            </li>
+            <li>
+              <NavLink>Oraçamentos</NavLink>
+            </li>
+          </ul>
         </article>
       </aside>
-      <MenuBox typeMenu={menuOpen} closeMenu={closeMenu} />
+      <span>
+        <MenuBox typeMenu={menuOpen} closeMenu={closeMenu} />
+      </span>
     </header>
   );
 };

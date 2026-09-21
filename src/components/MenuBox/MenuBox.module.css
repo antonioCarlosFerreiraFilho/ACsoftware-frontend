@@ -27,10 +27,10 @@
 
     transform: translateY(-10px);
     transition:
-      height 600ms ease-in-out,
+      height 400ms ease-in-out,
       opacity 300ms ease-in-out,
       transform 600ms ease-in-out,
-      visibility 0s linear 600ms;
+      visibility 0s linear 400ms;
   }
 
   .MenuBox ul.active {
@@ -39,9 +39,9 @@
     visibility: visible;
     transform: translateY(0);
     transition:
-      height 600ms ease-in-out,
+      height 500ms ease-in-out,
       opacity 300ms ease-in-out,
-      transform 600ms ease-in-out,
+      transform 500ms ease-in-out,
       visibility 0s linear 0s;
   }
 
