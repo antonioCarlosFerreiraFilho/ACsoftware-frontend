@@ -6,6 +6,7 @@ import { NavLink } from "react-router-dom";
 const MenuBox = ({ typeMenu, closeMenu }) => {
   return (
     <nav className={styles.MenuBox}>
+      {/*-- Menu Desktop --*/}
       <ul className={typeMenu ? styles.active : ""}>
         <li>
           <NavLink to="/" onClick={closeMenu}>
