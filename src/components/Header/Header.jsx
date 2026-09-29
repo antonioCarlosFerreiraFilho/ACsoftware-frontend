@@ -62,7 +62,7 @@ const Header = () => {
           </ul>
         </article>
       </aside>
-      {/*-- Container Menu Mobile --*/}
+      {/*-- Menu Mobile --*/}
       <span>
         <MenuBox typeMenu={menuOpen} closeMenu={closeMenu} />
       </span>
