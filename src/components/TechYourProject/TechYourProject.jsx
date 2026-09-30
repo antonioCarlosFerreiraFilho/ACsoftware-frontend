@@ -17,7 +17,7 @@ const TechYourProject = () => {
           <h1>Our Services</h1>
           <h2>That Wow Your Success</h2>
         </header>
-        {/*-- Cards --*/}
+        {/*-- Cards Services --*/}
         <aside className={styles.TechYourProject_Card}>
           <ul>
             <li>

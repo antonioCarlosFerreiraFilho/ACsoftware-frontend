@@ -9,12 +9,13 @@ import { useSelector, useDispatch } from "react-redux";
 import { showBanner } from "../../slices/bannerSlice";
 
 const BannerIntro = () => {
-  // REDUX
+  // Redux
   const dispatch = useDispatch();
-  //slices
+  // Slices
   const { banner, loading } = useSelector((state) => state.banner);
   const [activeIndex, setActiveIndex] = useState(0);
 
+  // Banner Scrool
   useEffect(() => {
     if (!banner?.length) return;
     const interval = setInterval(() => {
@@ -25,7 +26,7 @@ const BannerIntro = () => {
     return () => clearInterval(interval);
   }, [banner]);
 
-  //Rederizando
+  // Rederizando
   useEffect(() => {
     dispatch(showBanner());
   }, [dispatch]);
