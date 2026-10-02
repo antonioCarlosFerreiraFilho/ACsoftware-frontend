@@ -4,6 +4,7 @@ const Footer = () => {
   return (
     <main>
       <header></header>
+      <article></article>
       <footer></footer>
     </main>
   );
