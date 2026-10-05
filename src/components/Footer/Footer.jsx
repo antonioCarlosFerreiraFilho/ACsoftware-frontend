@@ -3,10 +3,10 @@ import styles from "./Footer.module.css";
 const Footer = () => {
   return (
     <main>
-      {/*-- Footer --*/}
+      {/*-- Header --*/}
       <header></header>
-      {/*-- Footer --*/}
       <article></article>
+      {/*-- Footer --*/}
       <footer></footer>
     </main>
   );
