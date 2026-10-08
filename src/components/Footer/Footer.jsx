@@ -6,7 +6,6 @@ const Footer = () => {
       {/*-- Header --*/}
       <header></header>
       {/*-- Article --*/}
-      {/*-- Article --*/}
       <article></article>
       {/*-- Footer --*/}
       <footer></footer>
