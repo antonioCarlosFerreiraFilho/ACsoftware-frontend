@@ -3,7 +3,6 @@ import styles from "./Footer.module.css";
 const Footer = () => {
   return (
     <main>
-      {/*-- Header --*/}
       <header></header>
 
       <article></article>
