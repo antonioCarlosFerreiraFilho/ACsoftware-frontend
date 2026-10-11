@@ -4,10 +4,6 @@ const Footer = () => {
   return (
     <main>
       <header></header>
-
-      <article></article>
-      {/*-- Footer --*/}
-      <footer></footer>
     </main>
   );
 };
