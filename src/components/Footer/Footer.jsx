@@ -3,7 +3,9 @@ import styles from "./Footer.module.css";
 const Footer = () => {
   return (
     <main>
-      <article></article>
+      <article>
+        <h1></h1>
+      </article>
     </main>
   );
 };
