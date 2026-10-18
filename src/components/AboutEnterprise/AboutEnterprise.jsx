@@ -13,6 +13,13 @@ const AboutEnterprise = () => {
             <img src="/IntroInfo/AboutIntro_01.png" alt="" />
           </aside>
 
+          <span className={styles.AboutEnterprise_ContainerImg_Experience}>
+            <h1>
+              25 <strong>+</strong>
+            </h1>
+            <h2>Years of Experience</h2>
+          </span>
+
           <aside className={styles.AboutEnterprise_ContainerImg_Last}>
             <img src="/IntroInfo/AboutIntro_02.png" alt="" />
           </aside>

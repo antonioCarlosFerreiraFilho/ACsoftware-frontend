@@ -55,6 +55,10 @@
     object-fit: cover;
   }
 
+  .AboutEnterprise_ContainerImg_Experience {
+    display: none;
+  }
+
   /*-- Image --*/
   .AboutEnterprise_ContainerImg_Last {
     width: 40%;
@@ -262,6 +266,60 @@
   }
 
   /*-- Image --*/
+  .AboutEnterprise_ContainerImg_Experience {
+    background-color: #ffffff95;
+    border: solid orange 2px;
+
+    display: block;
+
+    position: absolute;
+    top: -50px;
+    left: -10px;
+
+    z-index: 3;
+
+    width: 50%;
+    height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+  }
+
+  .AboutEnterprise_ContainerImg_Experience h1 {
+    color: rgb(195, 132, 15);
+
+    font-size: 3rem;
+    font-family: "Hind Siliguri", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    box-sizing: border-box;
+
+    padding: 0;
+    margin: 0;
+  }
+
+  .AboutEnterprise_ContainerImg_Experience h1 strong {
+    color: rgb(195, 132, 15);
+    padding: 0;
+    margin: 0;
+  }
+
+  .AboutEnterprise_ContainerImg_Experience h2 {
+    color: rgb(0, 0, 0);
+
+    font-size: 1.5rem;
+    font-family: "Kanit", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+
+    margin: 0 0 0px 0;
+    padding: 0;
+  }
+
   .AboutEnterprise_ContainerImg_Last {
     width: 65%;
     height: 50%;

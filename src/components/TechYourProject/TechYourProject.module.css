@@ -93,6 +93,13 @@
     box-sizing: border-box;
     padding: 1.5rem;
     margin-bottom: 4rem;
+    transition: all ease-in-out 600ms;
+    cursor: pointer;
+  }
+
+  .TechYourProject_Card ul li:hover {
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+    transition: all ease-in-out 600ms;
   }
 
   .TechYourProject_Card ul li figure {
