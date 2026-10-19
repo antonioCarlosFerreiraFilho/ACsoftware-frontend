@@ -6,7 +6,6 @@ import Background from "../Background/Background";
 const InfiniteCarousel = () => {
   return (
     <main className={styles.InfiniteCarousel}>
-      <Background />
       <section>
         <ul>
           <li></li>
