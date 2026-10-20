@@ -1,14 +1,19 @@
 // Css
 import styles from "./Home.module.css";
 // Components
+import Header from "../../components/Header/Header";
 import BannerIntro from "../../components/BannerIntro/BannerIntro";
+import FastQuote from "../../components/FastQuote/FastQuote";
 import AboutEnterprise from "../../components/AboutEnterprise/AboutEnterprise";
-import InfiniteCarousel from "../../components/InfiniteCarousel/InfiniteCarousel";
 import TechYourProject from "../../components/TechYourProject/TechYourProject";
 
 const Home = () => {
   return (
     <main className={styles.Home}>
+      {/*-- Header --*/}
+      <section>
+        <Header />
+      </section>
       {/*-- Banner --*/}
       <section>
         <BannerIntro />
@@ -16,10 +21,6 @@ const Home = () => {
       {/*-- AboutEnterprise --*/}
       <section>
         <AboutEnterprise />
-      </section>
-      {/*-- InfiniteCarousel --*/}
-      <section>
-        <InfiniteCarousel />
       </section>
       {/*-- TechYourProject --*/}
       <section>

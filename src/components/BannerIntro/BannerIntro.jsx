@@ -7,6 +7,8 @@ import { Link } from "react-router-dom";
 import { useSelector, useDispatch } from "react-redux";
 //Slice
 import { showBanner } from "../../slices/bannerSlice";
+// Components
+import FastQuote from "../FastQuote/FastQuote";
 
 const BannerIntro = () => {
   // Redux
@@ -37,61 +39,64 @@ const BannerIntro = () => {
       {loading ? (
         <p>loading...</p>
       ) : (
-        <nav>
-          {Array.isArray(banner) &&
-            banner.map((ban, index) => (
-              <figure
-                key={ban.id}
-                className={index === activeIndex ? styles.active : ""}
-              >
-                {/*-- Banner Image --*/}
-                <img src={ban.cover} alt={ban.title} />
-                {/*-- Banner Title --*/}
-                <div
-                  className={`${styles.Banner_box_Title} ${
-                    index === activeIndex
-                      ? "animate__animated animate__backInDown"
-                      : ""
-                  }`}
+        <>
+          <nav>
+            {Array.isArray(banner) &&
+              banner.map((ban, index) => (
+                <figure
+                  key={ban.id}
+                  className={index === activeIndex ? styles.active : ""}
                 >
-                  <figcaption>
-                    {ban.title} <strong>{ban.slogan}</strong>
-                  </figcaption>
-                </div>
-                {/*-- Banner Text --*/}
-                <div
-                  className={`${styles.Banner_box_Text} ${
-                    index === activeIndex
-                      ? "animate__animated animate__fadeInUp"
-                      : ""
-                  }`}
-                >
-                  <p>{ban.body}</p>
-                </div>
-                {/*-- Banner Links --*/}
-                <div className={styles.Banner_box_Links}>
-                  <Link
-                    className={`${
+                  {/*-- Banner Image --*/}
+                  <img src={ban.cover} alt={ban.title} />
+                  {/*-- Banner Title --*/}
+                  <div
+                    className={`${styles.Banner_box_Title} ${
                       index === activeIndex
-                        ? "animate__animated animate__fadeInLeft"
+                        ? "animate__animated animate__backInDown"
                         : ""
                     }`}
                   >
-                    Discover More
-                  </Link>
-                  <Link
-                    className={`${
+                    <figcaption>
+                      {ban.title} <strong>{ban.slogan}</strong>
+                    </figcaption>
+                  </div>
+                  {/*-- Banner Text --*/}
+                  <div
+                    className={`${styles.Banner_box_Text} ${
                       index === activeIndex
-                        ? "animate__animated animate__fadeInRight"
+                        ? "animate__animated animate__fadeInUp"
                         : ""
                     }`}
                   >
-                    See Project
-                  </Link>
-                </div>
-              </figure>
-            ))}
-        </nav>
+                    <p>{ban.body}</p>
+                  </div>
+                  {/*-- Banner Links --*/}
+                  <div className={styles.Banner_box_Links}>
+                    <Link
+                      className={`${
+                        index === activeIndex
+                          ? "animate__animated animate__fadeInLeft"
+                          : ""
+                      }`}
+                    >
+                      Descobrir
+                    </Link>
+                    <Link
+                      className={`${
+                        index === activeIndex
+                          ? "animate__animated animate__fadeInRight"
+                          : ""
+                      }`}
+                    >
+                      Orçamentos
+                    </Link>
+                  </div>
+                </figure>
+              ))}
+          </nav>
+          <FastQuote />
+        </>
       )}
     </main>
   );

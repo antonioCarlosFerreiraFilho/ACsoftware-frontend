@@ -27,13 +27,13 @@
   .Banner nav {
     width: 100vw;
     height: 100vh;
-    max-height: 900px;
+    max-height: 950px;
   }
 
   .Banner figure {
     width: 100%;
     height: 100vh;
-    max-height: 900px;
+    max-height: 950px;
 
     position: absolute;
     inset: 0;
@@ -56,7 +56,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: brightness(25%);
+    filter: brightness(80%);
   }
 
   /*-- Banner Title --*/
@@ -126,7 +126,7 @@
 
   .Banner_box_Links a:nth-child(1) {
     color: white;
-    background-color: rgb(158, 104, 3);
+    background-color: #ffa50090;
 
     font-size: 1rem;
     font-family: "Space Grotesk", sans-serif;
@@ -176,5 +176,58 @@
   /*-- Banner Text --*/
   .Banner_box_Text {
     max-width: 400px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  /*-- Banner Title --*/
+  .Banner_box_Title {
+    max-width: 600px;
+    position: absolute;
+    top: 20%;
+    z-index: 2;
+  }
+
+  .Banner figcaption {
+    color: rgb(243, 239, 239);
+
+    font-size: 4rem;
+    line-height: 80px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .Banner figcaption strong {
+    font-size: 4rem;
+  }
+
+  /*-- Banner Text --*/
+  .Banner_box_Text {
+    max-width: 600px;
+    top: 55%;
+  }
+
+  .Banner figure p {
+    color: rgb(215, 211, 211);
+
+    font-size: 1.5rem;
+    line-height: 30px;
+  }
+
+  /*-- Banner Links --*/
+  .Banner_box_Links {
+    max-width: 600px;
+    position: absolute;
+    top: 80%;
+  }
+
+  .Banner_box_Links a:nth-child(1) {
+    font-size: 1.5rem;
+    padding: 1.5rem 2.5rem;
+  }
+
+  .Banner_box_Links a:nth-child(2) {
+    font-size: 1.5rem;
+    padding: 1.5rem 2.5rem;
   }
 }

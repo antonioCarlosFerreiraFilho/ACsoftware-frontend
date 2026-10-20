@@ -59,6 +59,12 @@ const Header = () => {
             <li>
               <NavLink>Oraçamentos</NavLink>
             </li>
+            <li>
+              <NavLink>Serviços</NavLink>
+            </li>
+            <li>
+              <NavLink>Contact</NavLink>
+            </li>
           </ul>
         </article>
       </aside>

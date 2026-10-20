@@ -1,0 +1,398 @@
+@media screen and (min-width: 358px) {
+  .FastQuote {
+    width: 100%;
+    height: auto;
+  }
+
+  .FastQuote section {
+    width: 100%;
+    height: auto;
+
+    position: relative;
+  }
+
+  /*-- Animate BannerForm --*/
+
+  .Banner_clickViews {
+    border: none;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+    text-align: inherit;
+  }
+
+  .Banner_clickViews {
+    background-color: rgb(184, 125, 16);
+
+    width: 150px;
+    height: 30px;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0.2rem;
+    border-radius: 0px 10px 0 0;
+    box-sizing: border-box;
+
+    cursor: pointer;
+    z-index: 1500;
+  }
+
+  .Banner_box_arrow {
+    display: flex;
+    align-items: center;
+  }
+
+  .Banner_arrowDow {
+    color: white;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  .Banner_arrowDowJS {
+    display: none;
+  }
+
+  .Banner_arrowTop {
+    color: white;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    display: none;
+  }
+
+  .Banner_arrowTopJS {
+    display: block;
+  }
+
+  .Banner_box_infoForm p {
+    color: white;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    margin: 0;
+  }
+
+  /*-- Form Styles --*/
+  .Banner_content_form {
+    background-color: #252834;
+
+    width: 100%;
+    height: 0px;
+
+    visibility: hidden;
+    overflow: hidden;
+
+    transition: all ease-in-out 1s;
+
+    position: relative;
+  }
+
+  .Banner_content_formJS {
+    background-color: #252834;
+
+    width: 100%;
+    height: 300px;
+
+    visibility: visible;
+    transition: all ease-in-out 1s;
+  }
+
+  /*STYLE FORM INPUTS*/
+
+  .Banner_form_content {
+    width: 100%;
+
+    padding: 1rem;
+    box-sizing: border-box;
+  }
+
+  .Banner_form {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  .Banner_form input {
+    background-color: rgb(244, 241, 241);
+
+    height: 35px;
+
+    font-size: 1.1rem;
+
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    margin-bottom: 0.6rem;
+    padding: 0.7rem;
+
+    box-sizing: border-box;
+  }
+
+  .Banner_form input::placeholder {
+    color: rgb(126, 121, 121);
+
+    font-size: 1rem;
+    font-family: sans-serif;
+  }
+
+  .Banner_form textarea {
+    background-color: rgb(244, 241, 241);
+
+    height: 130px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    padding: 0.7rem;
+
+    box-sizing: border-box;
+  }
+
+  .Banner_form textarea::placeholder {
+    color: rgb(126, 121, 121);
+
+    font-size: 1rem;
+    font-family: sans-serif;
+  }
+
+  /*-----------------*/
+
+  .Banner_form_row {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .Banner_form_row input {
+    width: 48%;
+    height: 35px;
+  }
+
+  /*-----------------*/
+
+  .Banner_form_boxSubmit {
+    width: 100%;
+
+    margin-top: 0.6rem;
+  }
+
+  .Banner_form_boxSubmit input {
+    background-color: orangered;
+    color: white;
+
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    font-weight: bold;
+
+    border: none;
+    text-align: center;
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    padding: 0;
+
+    cursor: pointer;
+  }
+
+  .popUpErrorMessage {
+    width: 350px;
+    height: 100px;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    overflow: hidden;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .Banner_content_form {
+    height: 140px;
+
+    visibility: visible;
+  }
+
+  .Banner_arrowDow {
+    display: none;
+  }
+
+  .Banner_arrowDowJS {
+    display: none;
+  }
+
+  .Banner_arrowTop {
+    display: none;
+  }
+
+  .Banner_arrowTopJS {
+    display: none;
+  }
+
+  /*....Style Form....*/
+
+  .Banner_form {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+  }
+
+  .Banner_form input {
+    background-color: rgb(244, 241, 241);
+
+    width: 20%;
+    height: 45px;
+
+    font-size: 1.1rem;
+
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    margin-bottom: 0.6rem;
+    padding: 0.7rem;
+
+    box-sizing: border-box;
+  }
+
+  .Banner_form input::placeholder {
+    color: rgb(126, 121, 121);
+
+    font-size: 1rem;
+    font-family: sans-serif;
+  }
+
+  .Banner_form textarea {
+    background-color: rgb(244, 241, 241);
+
+    width: 40%;
+    height: 45px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    padding: 0.75rem;
+
+    outline: none;
+    border: none;
+
+    box-sizing: border-box;
+  }
+
+  .Banner_form textarea::placeholder {
+    color: rgb(126, 121, 121);
+
+    font-size: 1rem;
+    font-family: sans-serif;
+  }
+
+  .Banner_form_row {
+    width: 40%;
+
+    display: flex;
+    justify-content: flex-start;
+
+    margin: 0 5px 0 5px;
+  }
+
+  .Banner_form_row input {
+    width: 50%;
+    height: 45px;
+
+    margin: 0 5px 0 10px;
+  }
+
+  /*-----------------*/
+
+  .Banner_form_boxSubmit {
+    width: 100%;
+
+    margin-top: 0.6rem;
+  }
+
+  .Banner_form_boxSubmit input {
+    background-color: orangered;
+    color: white;
+
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    font-weight: bold;
+
+    text-align: center;
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    padding: 0;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .Banner_clickViews {
+    display: none;
+  }
+
+  .Banner_content_form {
+    height: 80px;
+
+    visibility: visible;
+  }
+
+  .Banner_content_form {
+    background-color: transparent;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+
+    position: absolute;
+    bottom: 0px;
+
+    z-index: 500;
+  }
+
+  .Banner_form_content {
+    background-color: #252834;
+
+    width: 1440px;
+
+    padding: 1rem;
+    box-sizing: border-box;
+  }
+
+  .Banner_form_styleDesk {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .Banner_form_boxSubmit {
+    width: 10%;
+
+    margin: 0 0 7px 10px;
+  }
+
+  .Banner_form_boxSubmit input {
+    background-color: orangered;
+    color: white;
+
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    font-weight: bold;
+
+    text-align: center;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    padding: 0;
+    margin: 0;
+  }
+}
