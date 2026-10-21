@@ -16,7 +16,7 @@ const BannerIntro = () => {
   // Slices
   const { banner, loading } = useSelector((state) => state.banner);
   const [activeIndex, setActiveIndex] = useState(0);
-
+  // Slices
   // Banner Scrool
   useEffect(() => {
     if (!banner?.length) return;
