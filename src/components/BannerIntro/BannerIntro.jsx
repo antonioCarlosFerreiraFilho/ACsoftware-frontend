@@ -9,6 +9,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { showBanner } from "../../slices/bannerSlice";
 // Components
 import FastQuote from "../FastQuote/FastQuote";
+//Slice
 
 const BannerIntro = () => {
   // Redux
