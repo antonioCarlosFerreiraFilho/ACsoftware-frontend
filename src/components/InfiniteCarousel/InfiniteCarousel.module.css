@@ -1,36 +1,72 @@
 @media screen and (min-width: 358px) {
-  .InfiniteCarousel {
-    position: relative;
+  .carousel {
     width: 100%;
-    min-height: 140px;
-    overflow: hidden;
-    isolation: isolate;
-  }
-
-  .InfiniteCarousel section {
-    width: 100%;
-    height: auto;
-  }
-
-  .InfiniteCarousel section ul {
-    width: 100%;
-    height: auto;
+    height: 140px;
 
     display: flex;
-    flex-direction: row;
+    justify-content: center;
+    align-items: center;
 
-    margin: 0;
-    padding: 0;
+    overflow: hidden;
+    position: relative;
 
-    list-style: none;
+    background-image: url("../../../public/Banner/background.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
   }
 
-  .InfiniteCarousel section ul li {
-    width: 50px;
-    height: 50px;
+  .track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 60px;
 
-    background-color: red;
+    animation: scroll 25s linear infinite;
 
-    margin: 0 10px 0 10px;
+    box-sizing: border-box;
+    padding: 2rem 0 2rem 0;
+  }
+
+  .item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    font-size: 2.5rem;
+    color: #dedada;
+
+    transition:
+      color 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .item:hover {
+    color: #0d99ff;
+    transform: scale(1.1);
+  }
+
+  /* Movimento contínuo */
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  /* Pausa quando o rato está sobre o carrossel */
+  .carousel:hover .track {
+    animation-play-state: paused;
+  }
+
+  /* Acessibilidade */
+  @media (prefers-reduced-motion: reduce) {
+    .track {
+      animation: none;
+    }
   }
 }
