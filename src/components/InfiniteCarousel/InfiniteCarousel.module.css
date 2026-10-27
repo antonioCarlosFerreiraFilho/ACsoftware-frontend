@@ -16,6 +16,18 @@
     background-size: cover;
   }
 
+  .carousel aside {
+    width: 100%;
+    max-width: 3000px;
+    height: auto;
+
+    overflow: hidden;
+  }
+
+  .carousel_Logo {
+    display: none;
+  }
+
   .track {
     display: flex;
     align-items: center;
@@ -54,7 +66,7 @@
     }
 
     to {
-      transform: translateX(-50%);
+      transform: translateX(-40%);
     }
   }
 
@@ -68,5 +80,30 @@
     .track {
       animation: none;
     }
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .carousel {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .carousel_Logo {
+    display: block;
+
+    width: 100px;
+    height: 100px;
+
+    padding: 0;
+    margin: 0;
+  }
+
+  .carousel_Logo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
   }
 }

@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "animate.css";
 // Pages
 import Home from "./pages/Home/Home";
+import Footer from "./pages/Footer/Footer";
 // Components
 import Header from "./components/Header/Header";
 // Background
@@ -15,6 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
         </Routes>
+        <Footer />
       </BrowserRouter>
     </>
   );

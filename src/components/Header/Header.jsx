@@ -25,7 +25,7 @@ const Header = () => {
         {/*-- Logo --*/}
         <article className={styles.Header_Container_Image}>
           <figure>
-            <img src="/Banner/Logo.png" alt="" />
+            <img src="/Banner/Logo.png" alt="Logo" />
           </figure>
         </article>
         {/*-- Container Links/Burger --*/}

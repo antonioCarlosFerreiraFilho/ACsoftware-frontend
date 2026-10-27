@@ -6,6 +6,7 @@ import BannerIntro from "../../components/BannerIntro/BannerIntro";
 import AboutEnterprise from "../../components/AboutEnterprise/AboutEnterprise";
 import TechYourProject from "../../components/TechYourProject/TechYourProject";
 import InfiniteCarousel from "../../components/InfiniteCarousel/InfiniteCarousel";
+import FrequentlyQuestion from "../../components/FrequentlyQuestion/FrequentlyQuestion";
 
 const Home = () => {
   return (
@@ -29,6 +30,10 @@ const Home = () => {
       {/*-- InfiniteCarousel --*/}
       <section>
         <InfiniteCarousel />
+      </section>
+      {/*-- FrequentlyQuestion --*/}
+      <section>
+        <FrequentlyQuestion />
       </section>
     </main>
   );
