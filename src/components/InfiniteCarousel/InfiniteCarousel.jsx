@@ -50,9 +50,11 @@ const InfiniteCarousel = () => {
 
   return (
     <section className={styles.carousel}>
+      {/*-- Container Logo --*/}
       <figure className={styles.carousel_Logo}>
         <img src="/Banner/Logo.png" alt="logo" />
       </figure>
+      {/*-- Carousel --*/}
       <aside>
         <div className={styles.track}>
           {items.map((tech, index) => {
@@ -71,6 +73,7 @@ const InfiniteCarousel = () => {
           })}
         </div>
       </aside>
+      {/*-- Container Logo --*/}
       <figure className={styles.carousel_Logo}>
         <img src="/Banner/Logo.png" alt="logo" />
       </figure>
