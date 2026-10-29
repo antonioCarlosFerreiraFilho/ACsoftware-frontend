@@ -188,17 +188,27 @@
 
   /*-- Card --*/
   .TechYourProject_Card ul li {
-    max-width: 355px;
+    max-width: 330px;
   }
 }
 
-@media screen and (min-width: 1050px) {
+@media screen and (min-width: 1000px) {
   /*-- Card --*/
-  .TechYourProject_Card ul li {
-    max-width: 330px;
-  }
 
   .TechYourProject_Card ul {
-    max-width: 1300px;
+    max-width: 1400px;
+    width: 100%;
+    height: auto;
+
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+    padding: 0;
+    margin: 0;
+  }
+
+  .TechYourProject_Card ul li {
+    max-width: 290px;
   }
 }

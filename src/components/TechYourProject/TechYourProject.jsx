@@ -109,6 +109,36 @@ const TechYourProject = () => {
                 </p>
               </nav>
             </li>
+
+            <li>
+              <figure>
+                <BsDatabaseFillGear />
+              </figure>
+              <nav>
+                <h1>Databases</h1>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic
+                  quas quis voluptatum reiciendis reprehenderit, beatae nihil
+                  velit deleniti iure, earum, libero natus. Aperiam eligendi
+                  tenetur veniam quidem fugit iste dolores.
+                </p>
+              </nav>
+            </li>
+
+            <li>
+              <figure>
+                <TbWorldSearch />
+              </figure>
+              <nav>
+                <h1>SEO</h1>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic
+                  quas quis voluptatum reiciendis reprehenderit, beatae nihil
+                  velit deleniti iure, earum, libero natus. Aperiam eligendi
+                  tenetur veniam quidem fugit iste dolores.
+                </p>
+              </nav>
+            </li>
           </ul>
         </aside>
       </section>

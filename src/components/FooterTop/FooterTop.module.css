@@ -5,6 +5,8 @@
     width: 100%;
     height: auto;
     min-height: 300px;
+
+    padding: 0 0 4rem 0;
   }
 
   /*-- Footer intro --*/
@@ -25,17 +27,18 @@
 
   .FooterTop_Header article {
     width: 80%;
+    max-width: 370px;
 
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: start;
 
     padding-top: 3rem;
   }
 
   /*-- Footer intro Logo --*/
   .FooterTop_Header article figure {
-    width: 150px;
+    width: 100px;
     height: 100px;
 
     margin: 0;
@@ -73,6 +76,7 @@
   /*-- Footer intro Description --*/
   .FooterTop_Header aside {
     width: 80%;
+    max-width: 350px;
   }
 
   .FooterTop_Header aside p {
@@ -82,6 +86,7 @@
     font-family: "Kanit", sans-serif;
     font-weight: 500;
     font-style: normal;
+    text-align: start;
 
     margin: 0 0 0 15px;
     padding: 0;
@@ -100,6 +105,7 @@
 
   .FooterTop_OurLinks aside {
     width: 70%;
+    max-width: 320px;
     height: auto;
   }
 
@@ -142,5 +148,175 @@
     align-items: center;
 
     margin: 10px 0 0 0;
+  }
+
+  /*-- LastedPosts --*/
+  .FooterTop_LastedPosts {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+
+    margin-top: 2rem;
+  }
+
+  .FooterTop_LastedPosts aside {
+    width: 70%;
+    max-width: 330px;
+    height: auto;
+  }
+
+  .FooterTop_LastedPosts aside h3 {
+    color: white;
+
+    font-size: 1.5rem;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 0;
+  }
+
+  /*-- LastedPosts Cards --*/
+  .FooterTop_LastedPosts aside nav {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 2rem;
+  }
+
+  .FooterTop_LastedPosts aside nav a {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+
+    text-decoration: none;
+    display: flex;
+
+    margin-top: 2rem;
+  }
+
+  .FooterTop_LastedPosts aside nav a:nth-child(1) {
+    margin-top: 0rem;
+  }
+
+  /*-- LastedPosts Card figure --*/
+  .FooterTop_LastedPosts aside nav a figure {
+    width: 35%;
+    height: 90px;
+
+    margin: 0;
+    padding: 0;
+
+    border-radius: 5px;
+
+    overflow: hidden;
+
+    background-color: red;
+  }
+
+  .FooterTop_LastedPosts aside nav a figure img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+  }
+
+  /*-- LastedPosts Card article --*/
+  .FooterTop_LastedPosts aside nav a article {
+    width: 60%;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  .FooterTop_LastedPosts aside nav a article h4 {
+    color: rgb(164, 158, 158);
+
+    font-size: 1.1rem;
+    font-family: "Kanit", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    margin: 0;
+    padding: 0;
+  }
+
+  .FooterTop_LastedPosts aside nav a article p {
+    color: orange;
+
+    font-size: 0.9rem;
+    font-family: "Kanit", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    margin: 10px 0 0 0;
+    padding: 0;
+  }
+
+  /*-- Social --*/
+  .FooterTop_Social {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+  }
+
+  .FooterTop_Social nav {
+    width: 70%;
+    max-width: 420px;
+    display: flex;
+    justify-content: space-around;
+
+    margin-top: 3rem;
+  }
+
+  .FooterTop_Social nav a {
+    background-color: rgb(62, 60, 60);
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+  }
+
+  .FooterTop_Social_incos {
+    color: white;
+
+    font-size: 1.3rem;
+    font-weight: bold;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  /*-- Container: FooterTop_Header, FooterTop_OurLinks --*/
+  .FooterTop_container {
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+  }
+
+  .FooterTop_Header {
+    width: 50%;
+    height: 274px;
+  }
+
+  .FooterTop_OurLinks {
+    width: 30%;
+    height: 274px;
+
+    margin-top: 6rem;
   }
 }
