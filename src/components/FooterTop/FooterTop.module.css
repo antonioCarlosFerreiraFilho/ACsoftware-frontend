@@ -6,6 +6,10 @@
     height: auto;
     min-height: 300px;
 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
     padding: 0 0 4rem 0;
   }
 
@@ -298,6 +302,10 @@
 }
 
 @media screen and (min-width: 768px) {
+  .FooterTop_Container {
+    max-width: 1000px;
+  }
+
   /*-- Container: FooterTop_Header, FooterTop_OurLinks --*/
   .FooterTop_container {
     width: 100%;
@@ -318,5 +326,26 @@
     height: 274px;
 
     margin-top: 6rem;
+  }
+
+  /*-- LastedPosts --*/
+  .FooterTop_LastedPosts aside {
+    width: 75%;
+    max-width: 700px;
+  }
+
+  /*-- LastedPosts Cards --*/
+  .FooterTop_LastedPosts aside nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 2rem;
+  }
+
+  .FooterTop_LastedPosts aside nav a {
+    width: 45%;
+    margin-top: 0rem;
   }
 }
