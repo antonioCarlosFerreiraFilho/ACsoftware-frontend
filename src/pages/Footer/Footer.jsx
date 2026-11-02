@@ -8,7 +8,6 @@ const Footer = () => {
   return (
     <main className={styles.Footer}>
       {/*-- FooterTop --*/}
-      {/*-- FooterTop --*/}
       <section>
         <FooterTop />
       </section>
