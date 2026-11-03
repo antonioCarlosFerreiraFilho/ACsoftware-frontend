@@ -8,7 +8,8 @@ import { FaInstagram, FaFacebookF, FaWhatsapp } from "react-icons/fa";
 const FooterTop = () => {
   return (
     <main className={styles.FooterTop}>
-      <section className={styles.FooterTop_Container}>
+      {/*-- Container --*/}
+      <section className={styles.FooterTop_content}>
         {/*-- Container: FooterTop_Header, FooterTop_OurLinks --*/}
         <aside className={styles.FooterTop_container}>
           {/*-- Header --*/}
@@ -72,21 +73,22 @@ const FooterTop = () => {
             </nav>
           </aside>
         </article>
-        {/*-- LastedPosts --*/}
-        <article className={styles.FooterTop_Social}>
-          <nav>
-            <NavLink>
-              <FaInstagram className={styles.FooterTop_Social_incos} />
-            </NavLink>
-            <NavLink>
-              <FaFacebookF className={styles.FooterTop_Social_incos} />
-            </NavLink>
-            <NavLink>
-              <FaWhatsapp className={styles.FooterTop_Social_incos} />
-            </NavLink>
-          </nav>
-        </article>
       </section>
+      {/*-- Social 
+      <article className={styles.FooterTop_Social}>
+        <nav>
+          <NavLink>
+            <FaInstagram className={styles.FooterTop_Social_incos} />
+          </NavLink>
+          <NavLink>
+            <FaFacebookF className={styles.FooterTop_Social_incos} />
+          </NavLink>
+          <NavLink>
+            <FaWhatsapp className={styles.FooterTop_Social_incos} />
+          </NavLink>
+        </nav>
+      </article>
+      --*/}
     </main>
   );
 };

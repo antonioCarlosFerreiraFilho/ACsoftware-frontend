@@ -7,14 +7,14 @@
     min-height: 300px;
 
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 
-    padding: 0 0 4rem 0;
+    padding: 0 0 3rem 0;
   }
 
   /*-- Footer intro --*/
-
   .FooterTop_Header {
     width: 100%;
     height: auto;
@@ -31,10 +31,10 @@
 
   .FooterTop_Header article {
     width: 80%;
-    max-width: 370px;
+    max-width: 285px;
 
     display: flex;
-    align-items: center;
+    align-items: end;
     justify-content: start;
 
     padding-top: 3rem;
@@ -66,6 +66,9 @@
     font-family: "Kanit", sans-serif;
     font-weight: 500;
     font-style: normal;
+
+    margin: 0 0 1rem 0;
+    padding: 0;
   }
 
   .FooterTop_Header article h1 strong {
@@ -75,12 +78,15 @@
     font-family: "Kanit", sans-serif;
     font-weight: 500;
     font-style: normal;
+
+    margin: 0;
+    padding: 0;
   }
 
   /*-- Footer intro Description --*/
   .FooterTop_Header aside {
     width: 80%;
-    max-width: 350px;
+    max-width: 400px;
   }
 
   .FooterTop_Header aside p {
@@ -277,7 +283,7 @@
     display: flex;
     justify-content: space-around;
 
-    margin-top: 3rem;
+    margin-top: 2rem;
   }
 
   .FooterTop_Social nav a {
@@ -302,13 +308,10 @@
 }
 
 @media screen and (min-width: 768px) {
-  .FooterTop_Container {
-    max-width: 1000px;
-  }
-
   /*-- Container: FooterTop_Header, FooterTop_OurLinks --*/
   .FooterTop_container {
     width: 100%;
+    max-width: 1000px;
     height: auto;
 
     display: flex;
@@ -347,5 +350,39 @@
   .FooterTop_LastedPosts aside nav a {
     width: 45%;
     margin-top: 0rem;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .FooterTop_content {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .FooterTop_container {
+    width: 60%;
+  }
+
+  .FooterTop_LastedPosts {
+    width: 40%;
+
+    margin-top: 5.8rem;
+  }
+
+  /*-- LastedPosts Cards --*/
+  .FooterTop_LastedPosts aside nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 1rem;
+  }
+
+  .FooterTop_LastedPosts aside nav a {
+    width: 100%;
+    margin-top: 2rem;
   }
 }

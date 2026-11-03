@@ -27,10 +27,7 @@ const Home = () => {
       <section>
         <TechYourProject />
       </section>
-      {/*-- InfiniteCarousel --*/}
-      <section>
-        <InfiniteCarousel />
-      </section>
+
       {/*-- FrequentlyQuestion --*/}
       <section>
         <FrequentlyQuestion />
