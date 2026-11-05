@@ -333,3 +333,9 @@
     max-width: 1200px;
   }
 }
+
+@media screen and (min-width: 1500px) {
+  .AboutEnterprise section {
+    max-width: 1400px;
+  }
+}

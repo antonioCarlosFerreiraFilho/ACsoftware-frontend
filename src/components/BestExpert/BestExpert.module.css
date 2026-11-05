@@ -1,0 +1,183 @@
+.Professionals {
+  background-color: white;
+
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Header */
+.Header {
+  text-align: center;
+  margin-bottom: 55px;
+
+  padding-top: 4rem;
+}
+
+.Header span {
+  color: #f47735;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.Header h2 {
+  color: #252525;
+  font-size: 48px;
+  font-weight: 700;
+  margin: 12px 0 0;
+}
+
+/* Container */
+
+.Container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  padding-bottom: 4rem;
+}
+
+/* Carousel */
+
+.Carousel {
+  display: flex;
+  gap: 30px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  padding-bottom: 10px;
+}
+
+.Carousel::-webkit-scrollbar {
+  display: none;
+}
+
+/* Cards */
+
+.Card {
+  flex: 0 0 300px;
+  min-width: 0;
+
+  border: 1px solid #dedede;
+  border-radius: 4px;
+
+  overflow: hidden;
+
+  scroll-snap-align: start;
+}
+
+/* Image */
+
+.Image {
+  width: 100%;
+  height: 350px;
+  background-color: #e9e9e9;
+}
+
+.Image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Information */
+
+.Information {
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 15px;
+}
+
+.Information h3 {
+  font-size: 22px;
+  color: #252525;
+  margin: 0 0 8px;
+}
+
+.Information p {
+  color: #f47735;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Desktop: quatro cards sem scroll */
+
+@media (min-width: 1200px) {
+  .Carousel {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    overflow: visible;
+  }
+
+  .Card {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .Header h2 {
+    font-size: 34px;
+  }
+
+  .Header {
+    margin-bottom: 35px;
+  }
+
+  .Card {
+    flex-basis: 270px;
+  }
+
+  .Image {
+    height: 300px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .Professionals {
+    padding: 45px 15px;
+  }
+
+  .Header h2 {
+    font-size: 28px;
+  }
+
+  .Card {
+    flex-basis: 85%;
+  }
+
+  .Image {
+    height: 280px;
+  }
+}
+
+@media (min-width: 1500px) {
+  /* Header */
+  .Header {
+    padding-top: 0rem;
+  }
+
+  .Container {
+    width: 100%;
+    max-width: 1390px;
+    margin: 0 auto;
+
+    padding-bottom: 10rem;
+  }
+}

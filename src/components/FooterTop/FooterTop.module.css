@@ -356,7 +356,7 @@
 @media screen and (min-width: 1200px) {
   .FooterTop_content {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1300px;
     display: flex;
     justify-content: space-between;
   }

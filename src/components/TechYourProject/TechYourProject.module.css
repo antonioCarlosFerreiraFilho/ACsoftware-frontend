@@ -212,3 +212,9 @@
     max-width: 290px;
   }
 }
+
+@media screen and (min-width: 1500px) {
+  .TechYourProject_Card ul li {
+    max-width: 340px;
+  }
+}

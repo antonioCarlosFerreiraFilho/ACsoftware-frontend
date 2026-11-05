@@ -12,7 +12,6 @@ const Footer = () => {
         <FooterTop />
       </section>
       {/*-- FooterLow --*/}
-      {/*-- FooterLow --*/}
       <section>
         <FooterLow />
       </section>

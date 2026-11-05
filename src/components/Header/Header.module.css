@@ -214,3 +214,39 @@
     cursor: pointer;
   }
 }
+
+@media screen and (min-width: 1500px) {
+  /*-- Header Container --*/
+  .Header aside {
+    max-width: 1400px;
+
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /*-- Header Image Logo --*/
+  .Header_Container_Image {
+    width: 12%;
+    margin-top: 0rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .Header_Container_Image figure img {
+    object-fit: cover;
+
+    margin-top: 0.5rem;
+  }
+
+  /*-- Header Menu Burger --*/
+  .Header_Container_burger {
+    width: 70%;
+  }
+
+  /*-- Header descktop --*/
+  .Header_Container_burger_links {
+    margin: 0rem 0 0 0;
+  }
+}
