@@ -1,6 +1,9 @@
-import { useMemo } from "react";
+// Css
 import styles from "./Background.module.css";
+// React
+import { useMemo } from "react";
 
+// Function Animated
 function generateStars(amount) {
   return Array.from({ length: amount }, () => {
     const x = Math.floor(Math.random() * 2000);
