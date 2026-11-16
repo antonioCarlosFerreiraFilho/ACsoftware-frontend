@@ -8,7 +8,7 @@ const AboutEnterprise = () => {
     <main className={styles.AboutEnterprise}>
       <section>
         {/*-- Container Images --*/}
-        {/*-- Container Images --*/}
+
         <figure>
           <aside className={styles.AboutEnterprise_ContainerImg_First}>
             <img src="/IntroInfo/AboutIntro_01.png" alt="" />
