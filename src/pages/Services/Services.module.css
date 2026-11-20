@@ -1,0 +1,37 @@
+@media screen and (min-width: 358px) {
+  .Services .Services_CardServices_BrokenBox .Services_BrokenBox {
+    display: none;
+  }
+
+  .Services_BannerServices {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 900px) {
+  .Services {
+    width: 100%;
+  }
+
+  .Services .Services_CardServices_BrokenBox {
+    display: flex;
+    justify-content: center;
+  }
+
+  .Services .Services_CardServices_BrokenBox div {
+    width: 100%;
+    max-width: 1450px;
+
+    display: flex;
+  }
+
+  .Services .Services_CardServices_BrokenBox .Services_CardServices {
+    width: 70%;
+  }
+
+  .Services .Services_CardServices_BrokenBox .Services_BrokenBox {
+    width: 30%;
+
+    display: block;
+  }
+}

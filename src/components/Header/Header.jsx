@@ -61,7 +61,7 @@ const Header = () => {
               <NavLink>Oraçamentos</NavLink>
             </li>
             <li>
-              <NavLink>Serviços</NavLink>
+              <NavLink to="/services">Serviços</NavLink>
             </li>
             <li>
               <NavLink>Contact</NavLink>

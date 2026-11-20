@@ -12,27 +12,25 @@ import ScrollBox from "../../components/ScrollBox/ScrollBox";
 const Home = () => {
   return (
     <main className={styles.Home}>
-      {/*-- Header --*/}
       <section>
         <Header />
       </section>
-      {/*-- Banner --*/}
+
       <section>
         <BannerIntro />
       </section>
-      {/*-- Container --*/}
+
       <section className={styles.Home_Container}>
-        {/*-- AboutEnterprise --*/}
+        <div className={styles.Home_Container_Content}>
+          <AboutEnterprise />
+          <TechYourProject />
+          <BestExpert />
+          <FrequentlyQuestion />
+        </div>
+
         <aside className={styles.Home_Container_ScrollBox}>
           <ScrollBox />
         </aside>
-        <AboutEnterprise />
-        {/*-- TechYourProject --*/}
-        <TechYourProject />
-        {/*-- BestExpert --*/}
-        <BestExpert />
-        {/*-- FrequentlyQuestion --*/}
-        <FrequentlyQuestion />
       </section>
     </main>
   );

@@ -1,11 +1,11 @@
 @media screen and (min-width: 358px) {
   .ScrollBox {
-    background-color: red;
+    background-color: transparent;
 
     width: 250px;
-    height: 300px;
+    height: 600px;
 
-    border: 2px solid rgb(220, 216, 216);
+    border: 2px solid orange;
     border-radius: 20px;
   }
 }
