@@ -47,7 +47,7 @@ const BrokenBox = () => {
           <aside>
             <NavLink>
               <figure>
-                <img src="/Banner/Banner_01.jpg" alt="Recent Post" />
+                <img src="/Banner/ban_01.jpg" alt="Recent Post" />
               </figure>
               <div>
                 <h3>França Paris</h3>
@@ -56,7 +56,7 @@ const BrokenBox = () => {
             </NavLink>
             <NavLink>
               <figure>
-                <img src="/Banner/Banner_03.jpg" alt="Recent Post" />
+                <img src="/Banner/ban_02.jpg" alt="Recent Post" />
               </figure>
               <div>
                 <h3>França Paris</h3>
@@ -65,7 +65,7 @@ const BrokenBox = () => {
             </NavLink>
             <NavLink>
               <figure>
-                <img src="/Banner/Banner_04.jpg" alt="Recent Post" />
+                <img src="/Banner/ban_00.jpg" alt="Recent Post" />
               </figure>
               <div>
                 <h3>França Paris</h3>
@@ -74,7 +74,7 @@ const BrokenBox = () => {
             </NavLink>
             <NavLink>
               <figure>
-                <img src="/Banner/Banner_06.jpg" alt="Recent Post" />
+                <img src="/Banner/ban_01.jpg" alt="Recent Post" />
               </figure>
               <div>
                 <h3>França Paris</h3>
@@ -88,7 +88,7 @@ const BrokenBox = () => {
           <h2>FOLLOW US</h2>
           <aside>
             <figure>
-              <img src="/Profile/Me.jpeg" alt="Imagem de Perfil" />
+              <img src="/Banner/logo_01.png" alt="Imagem de Perfil" />
             </figure>
             <div>
               <p>
@@ -127,7 +127,7 @@ const BrokenBox = () => {
                 <TfiEmail className={styles.BrokenBox_Call_And_Email_icons} />
               </figure>
               <h5>EMAIL</h5>
-              <p>LotusTrips.support@gmail.com</p>
+              <p>ACFsoftware&hardware.PT@gmail.com</p>
             </li>
           </ul>
         </article>

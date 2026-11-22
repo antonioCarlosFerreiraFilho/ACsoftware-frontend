@@ -1,11 +1,183 @@
 @media screen and (min-width: 358px) {
   .ScrollBox {
-    background-color: transparent;
+    background-color: rgb(255, 255, 255);
 
     width: 250px;
     height: 600px;
 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
     border: 2px solid orange;
     border-radius: 20px;
+  }
+
+  /*-- Section ---*/
+  .ScrollBox_Services_list {
+    width: 90%;
+    height: 90%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+  }
+
+  .ScrollBox_Services_list article {
+    width: 95%;
+    height: 100%;
+    border-radius: 20px;
+  }
+
+  .ScrollBox_Services_list article h1 {
+    color: black;
+
+    font-size: 1.5rem;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align: start;
+  }
+
+  .ScrollBox_Services_list article h1 strong {
+    color: rgb(240, 169, 37);
+  }
+
+  .ScrollBox_Services_list article nav {
+    width: 100%;
+  }
+
+  .ScrollBox_Services_list article nav a {
+    background-color: rgb(255, 255, 255);
+
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+
+    border: 1px solid rgb(222, 222, 222);
+    border-left: 3px solid rgb(222, 222, 222);
+    position: relative;
+
+    margin-bottom: 25px;
+    transition: all ease-in-out 600ms;
+  }
+
+  .ScrollBox_Services_list article nav a:hover {
+    background-color: rgb(252, 165, 3);
+    border-left: 3px solid black;
+    transition: all ease-in-out 600ms;
+  }
+
+  .ScrollBox_Services_list article nav a:hover p {
+    color: white;
+
+    transition: all ease-in-out 500ms;
+  }
+
+  .ScrollBox_Services_list article nav a p {
+    color: black;
+
+    font-size: 1.2rem;
+    font-family: "Kanit", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: start;
+
+    margin: 0 0 0 10px;
+  }
+
+  .ScrollBox_Services_list article nav a span {
+    background-color: rgb(246, 244, 244);
+
+    width: 40px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid rgb(222, 222, 222);
+
+    position: absolute;
+    top: 5px;
+    right: -5px;
+
+    transition: all ease-in-out 500ms;
+  }
+
+  .ScrollBox_Services_list article nav a:hover span {
+    background-color: black;
+    border: 2px solid black;
+    transition: all ease-in-out 500ms;
+  }
+
+  .ScrollBox_Services_list article nav a span:last-child {
+    color: black;
+
+    font-size: 1rem;
+  }
+
+  .ScrollBox_Services_list article nav a:hover span:last-child {
+    color: white;
+  }
+
+  /*-- footer ---*/
+  .ScrollBox footer {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+  }
+
+  .ScrollBox footer article {
+    width: 90%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ScrollBox footer article aside {
+    width: 90%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ScrollBox footer article aside h2 {
+    color: black;
+
+    font-size: 1.5rem;
+    font-family: "Hind Siliguri", sans-serif;
+    font-weight: 400;
+    text-align: center;
+    font-style: normal;
+
+    margin: 0;
+  }
+
+  .ScrollBox footer article aside span {
+    background-color: orange;
+
+    width: 50px;
+    height: 4px;
+    border-radius: 30px;
+  }
+
+  .ScrollBox footer article p {
+    color: orange;
+
+    font-size: 1.4rem;
+    font-family: "Lexend Deca", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
   }
 }
