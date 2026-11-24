@@ -8,7 +8,6 @@ import { FaArrowRight } from "react-icons/fa";
 const ScrollBox = () => {
   return (
     <aside className={styles.ScrollBox}>
-      {/*- container -*/}
       <section className={styles.ScrollBox_Services_list}>
         <article>
           <h1>
