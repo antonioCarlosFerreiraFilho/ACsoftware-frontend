@@ -5,8 +5,6 @@ import "animate.css";
 import Home from "./pages/Home/Home";
 import Services from "./pages/Services/Services";
 import Footer from "./pages/Footer/Footer";
-// Components
-import Header from "./components/Header/Header";
 
 function App() {
   return (
