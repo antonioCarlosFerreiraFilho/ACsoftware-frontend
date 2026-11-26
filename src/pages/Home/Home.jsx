@@ -4,6 +4,7 @@ import styles from "./Home.module.css";
 import Header from "../../components/Header/Header";
 import BannerIntro from "../../components/BannerIntro/BannerIntro";
 import AboutEnterprise from "../../components/AboutEnterprise/AboutEnterprise";
+import CarouselBestService from "../../components/CarouselBestService/CarouselBestService";
 import TechYourProject from "../../components/TechYourProject/TechYourProject";
 import BestExpert from "../../components/BestExpert/BestExpert";
 import FrequentlyQuestion from "../../components/FrequentlyQuestion/FrequentlyQuestion";
@@ -23,6 +24,9 @@ const Home = () => {
       <section className={styles.Home_Container}>
         <div className={styles.Home_Container_Content}>
           <AboutEnterprise />
+
+          <CarouselBestService />
+
           <TechYourProject />
           <BestExpert />
           <FrequentlyQuestion />

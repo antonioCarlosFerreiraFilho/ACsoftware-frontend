@@ -1,0 +1,456 @@
+/* ==============================
+   BANNER
+============================== */
+
+.hero {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.heroContent {
+  height: 450px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ==============================
+   IMAGENS
+============================== */
+
+.images {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  opacity: 0;
+  scale: 1;
+
+  object-fit: cover;
+  filter: brightness(0.4);
+  transition: all ease-in-out 2s;
+}
+
+.imageActive {
+  opacity: 1;
+  scale: 1.4;
+  filter: brightness(0.6);
+  transition: all ease-in-out 4s;
+}
+
+/* ==============================
+   CONTEÚDO DO BANNER
+============================== */
+
+.overlay {
+  width: 100%;
+  height: 100%;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 10;
+}
+
+.slides {
+  width: 100%;
+  height: 200px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+  position: relative;
+}
+
+.slide {
+  position: absolute;
+  top: -250px;
+
+  text-align: center;
+  transition: all ease-in-out 1.2s;
+}
+
+.slideActive {
+  top: 0;
+  transition: all ease-in-out 2s;
+}
+
+.slide h1 {
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-align: center;
+  margin: 0;
+}
+
+.eyebrow {
+  color: orange;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.description {
+  color: rgb(255, 247, 247);
+  font-family: "Abel", sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 0.5rem 0 1rem;
+}
+
+.slide a {
+  display: inline-block;
+
+  background-color: rgb(199, 136, 19);
+  color: white;
+
+  padding: 5px 40px;
+  border-radius: 20px;
+
+  text-decoration: none;
+}
+
+/* ==============================
+   BOTÃO DO FORMULÁRIO
+============================== */
+
+.toggle {
+  width: 150px;
+  height: 30px;
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  padding: 0.2rem;
+  box-sizing: border-box;
+
+  background-color: rgb(184, 125, 16);
+  border: none;
+  border-radius: 0 10px 0 0;
+
+  cursor: pointer;
+  z-index: 20;
+}
+
+.toggleIcons {
+  display: flex;
+  align-items: center;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.arrowHidden {
+  display: none;
+}
+
+.toggle > span:last-child {
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* ==============================
+   FORMULÁRIO
+============================== */
+
+.contactForm {
+  width: 100%;
+  height: 0;
+
+  position: relative;
+
+  background-color: #252834;
+  visibility: hidden;
+  overflow: hidden;
+
+  transition: all ease-in-out 1s;
+}
+
+.formOpen {
+  height: 300px;
+  visibility: visible;
+}
+
+.formInner {
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.fields {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.fields input {
+  height: 35px;
+
+  background-color: rgb(244, 241, 241);
+
+  font-size: 1.1rem;
+
+  border: none;
+  outline: none;
+  border-radius: 5px;
+
+  margin-bottom: 0.6rem;
+  padding: 0.7rem;
+
+  box-sizing: border-box;
+}
+
+.fields input::placeholder,
+.fields textarea::placeholder {
+  color: rgb(126, 121, 121);
+  font-family: sans-serif;
+  font-size: 1rem;
+}
+
+.fields textarea {
+  height: 130px;
+
+  background-color: rgb(244, 241, 241);
+
+  border: none;
+  border-radius: 5px;
+  outline: none;
+
+  font-family: sans-serif;
+  font-size: 1.1rem;
+
+  padding: 0.7rem;
+  box-sizing: border-box;
+}
+
+.fieldRow {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.fieldRow input {
+  width: 48%;
+}
+
+/* ==============================
+   SUBMISSÃO
+============================== */
+
+.submit {
+  width: 100%;
+  margin-top: 0.6rem;
+}
+
+.submit input {
+  width: 100%;
+  height: 40px;
+
+  background-color: orangered;
+  color: white;
+
+  font-family: sans-serif;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-align: center;
+
+  border: none;
+  border-radius: 10px;
+  padding: 0;
+
+  cursor: pointer;
+}
+
+.submit input:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* ==============================
+   MENSAGENS
+============================== */
+
+.feedback {
+  width: 350px;
+  height: 100px;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+  z-index: 5;
+}
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media screen and (min-width: 500px) {
+  .heroContent {
+    height: 400px;
+  }
+
+  .slides {
+    height: 200px;
+  }
+
+  .slide h1 {
+    font-size: 2rem;
+  }
+
+  .eyebrow {
+    font-size: 1.4rem;
+    font-weight: bold;
+  }
+
+  .description {
+    font-size: 1.5rem;
+  }
+
+  .slide a {
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 5px 50px;
+  }
+}
+
+@media screen and (min-width: 700px) {
+  .heroContent {
+    height: 300px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .contactForm,
+  .contactForm.formOpen {
+    height: 140px;
+    visibility: visible;
+  }
+
+  .toggle {
+    height: 35px;
+  }
+
+  .toggleIcons {
+    display: none;
+  }
+
+  .toggle > span:last-child {
+    font-size: 1.1rem;
+  }
+
+  .fields {
+    flex-direction: row;
+  }
+
+  .fields input {
+    width: 20%;
+    height: 45px;
+  }
+
+  .fields textarea {
+    width: 40%;
+    height: 45px;
+    padding: 0.75rem;
+  }
+
+  .fieldRow {
+    width: 40%;
+    justify-content: flex-start;
+    margin: 0 5px;
+  }
+
+  .fieldRow input {
+    width: 50%;
+    height: 45px;
+    margin: 0 5px 0 10px;
+  }
+
+  .submit {
+    margin-top: 0.6rem;
+  }
+}
+
+@media screen and (min-width: 800px) {
+  .heroContent {
+    height: 400px;
+  }
+}
+
+@media screen and (min-width: 1600px) {
+  .feedback {
+    top: 75%;
+  }
+
+  .contactForm,
+  .contactForm.formOpen {
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+
+    position: absolute;
+    bottom: 0;
+
+    background-color: transparent;
+    visibility: visible;
+
+    z-index: 20;
+  }
+
+  .toggle {
+    display: none;
+  }
+
+  .formInner {
+    width: 1440px;
+    padding: 1rem;
+    background-color: #252834;
+  }
+
+  .formInner form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .submit {
+    width: 10%;
+    margin: 0 0 7px 10px;
+  }
+
+  .submit input {
+    height: 50px;
+    margin: 0;
+  }
+}

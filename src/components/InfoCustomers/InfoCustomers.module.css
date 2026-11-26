@@ -1,0 +1,393 @@
+@media screen and (min-width: 358px) {
+  .infoCustomers {
+    background-color: #252834;
+  }
+
+  .container {
+    position: relative;
+  }
+
+  .information {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 3rem 0;
+  }
+
+  .eyebrow {
+    color: orangered;
+
+    font-size: 1rem;
+    font-family: "Kanit", sans-serif;
+  }
+
+  .information h2 {
+    color: white;
+
+    font-size: 2rem;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1px;
+
+    margin: 0;
+  }
+
+  .statistics article {
+    margin-top: 2rem;
+  }
+
+  .statistics dl {
+    margin: 0;
+  }
+
+  .statistics dd {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    font-size: 2rem;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+
+    margin: 0;
+  }
+
+  .statistics dt {
+    color: white;
+
+    text-align: center;
+    font-size: 1rem;
+    font-family: "Kanit", sans-serif;
+  }
+
+  .reviews {
+    background-color: white;
+
+    width: 100%;
+    max-width: 400px;
+    overflow: hidden;
+
+    margin: 1rem 0 0;
+
+    position: relative;
+    z-index: 200;
+  }
+
+  .reviewsViewport {
+    width: 400%;
+
+    display: flex;
+    align-items: center;
+
+    overflow-x: scroll;
+  }
+
+  .reviewsViewport::-webkit-scrollbar {
+    display: none;
+  }
+
+  .reviewsTrack {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    overflow-y: hidden;
+
+    transition: all ease-in-out 2s;
+  }
+
+  .reviewCard {
+    width: 100%;
+
+    padding: 2rem 0.5rem;
+    box-sizing: border-box;
+  }
+
+  .reviewCard > header {
+    display: flex;
+  }
+
+  .avatar {
+    background-image: url("./Banner/ban_00.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 50px;
+    height: 50px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+
+  .reviewHeading {
+    width: 280px;
+
+    display: flex;
+    flex-direction: column;
+
+    margin: 0;
+  }
+
+  .reviewHeading p {
+    color: orangered;
+
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1px;
+
+    margin: 0;
+  }
+
+  .reviewHeading h3 {
+    color: black;
+
+    font-size: 1.5rem;
+    font-family: "Chakra Petch", sans-serif;
+
+    margin: 0;
+  }
+
+  .reviewCard blockquote {
+    padding: 1.2rem 0.5rem 0.5rem;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  .reviewCard blockquote p {
+    color: black;
+
+    font-size: 1rem;
+    line-height: 22px;
+    font-family: "Chakra Petch", sans-serif;
+
+    margin: 0;
+  }
+
+  .reviewCard footer {
+    width: 100%;
+  }
+
+  .reviewCard cite {
+    display: block;
+
+    color: black;
+
+    font-size: 1rem;
+    font-weight: bold;
+    font-style: normal;
+    font-family: sans-serif;
+
+    margin: 1rem 0 0;
+  }
+
+  .emergency {
+    background-image: url("./Banner/ban_01.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    height: 200px;
+
+    margin-bottom: 8rem;
+  }
+
+  .emergencyPanel {
+    background-color: rgb(236, 92, 39);
+
+    width: 300px;
+    height: 200px;
+
+    position: absolute;
+    bottom: -100px;
+    right: 0;
+
+    z-index: 4000;
+  }
+
+  .emergencyPanel > div {
+    padding: 0.5rem 1.4rem;
+    box-sizing: border-box;
+  }
+
+  .emergencyPanel h2 {
+    color: white;
+
+    font-size: 1.5rem;
+    font-family: "Chakra Petch", sans-serif;
+
+    margin: 0.5rem 0 0;
+  }
+
+  .emergencyPanel p {
+    color: white;
+
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 22px;
+    font-family: sans-serif;
+
+    margin: 1rem 0 0;
+  }
+
+  .emergencyPanel a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    text-decoration: none;
+
+    margin-top: 1rem;
+  }
+
+  .emergencyPanel a svg {
+    margin-right: 10px;
+  }
+
+  .emergencyPanel a span {
+    font-weight: bold;
+  }
+}
+
+@media screen and (min-width: 600px) {
+  .statistics {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-evenly;
+  }
+}
+
+@media screen and (min-width: 700px) {
+  .container {
+    position: relative;
+  }
+
+  .emergency {
+    width: 70%;
+    height: 370px;
+
+    position: absolute;
+    bottom: 0;
+    right: 0;
+
+    z-index: 100;
+
+    margin-bottom: 0;
+  }
+
+  .emergencyPanel {
+    width: 63%;
+    max-width: 310px;
+    height: 200px;
+
+    top: -20%;
+    right: 0;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .information {
+    padding: 3rem 0 5rem;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .reviews {
+    max-width: 500px;
+    height: 400px;
+  }
+
+  .avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .reviewHeading {
+    width: 300px;
+  }
+
+  .reviewHeading p {
+    font-size: 1.4rem;
+    letter-spacing: 1.2px;
+  }
+
+  .reviewHeading h3 {
+    font-size: 1.9rem;
+  }
+
+  .reviewCard blockquote p {
+    font-size: 1.3rem;
+    line-height: 25px;
+  }
+
+  .emergency {
+    height: 450px;
+  }
+
+  .emergencyPanel {
+    max-width: 400px;
+    height: 250px;
+
+    bottom: 0;
+    right: 30%;
+    top: auto;
+  }
+
+  .emergencyPanel h2 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .emergencyPanel p {
+    color: rgb(251, 246, 246);
+
+    font-size: 1.3rem;
+    text-align: center;
+    line-height: 29px;
+  }
+
+  .emergencyPanel a {
+    margin-top: 1rem;
+  }
+
+  .emergencyPanel a svg {
+    font-size: 1.5rem;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .information {
+    padding: 3rem 0 8rem;
+  }
+
+  .eyebrow {
+    font-size: 2rem;
+    margin: 0;
+  }
+
+  .information h2 {
+    font-size: 3rem;
+  }
+
+  .statistics dd {
+    font-size: 2.6rem;
+  }
+
+  .statistics dt {
+    font-size: 2rem;
+  }
+
+  .statistics article {
+    margin-top: 4rem;
+  }
+}
