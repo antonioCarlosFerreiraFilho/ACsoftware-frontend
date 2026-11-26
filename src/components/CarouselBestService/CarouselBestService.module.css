@@ -1,0 +1,194 @@
+@media screen and (min-width: 358px) {
+  .carouselBestService {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(to bottom, rgb(245, 241, 241) 0%, #ffffff 100%);
+  }
+
+  .content {
+    width: 100%;
+    max-width: 1300px;
+    overflow: hidden;
+
+    margin: 1rem 0;
+
+    box-sizing: border-box;
+  }
+
+  /* Content - Containers */
+  .viewport {
+    width: 400%;
+
+    display: flex;
+    align-items: center;
+    overflow-x: scroll;
+  }
+
+  /* Container Cards */
+  .track {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    overflow-y: hidden;
+
+    transition: all ease-in-out 2s;
+  }
+
+  /* Card */
+  .card {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+  }
+
+  /* Card - Figure - Image */
+  .imageContainer {
+    width: 90%;
+    max-height: 300px;
+    min-height: 250px;
+
+    overflow: hidden;
+    border-radius: 10px 10px 0 0;
+
+    margin: 0;
+    padding: 0;
+
+    position: relative;
+  }
+
+  .imageContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Card - Background */
+  .imageOverlay {
+    background-image: linear-gradient(to bottom, #00000010, #00000070);
+
+    width: 100%;
+    height: 40%;
+
+    position: absolute;
+    bottom: 0;
+
+    transition: all ease-in-out 600ms;
+  }
+
+  /* Card - Animation */
+  .card:hover .imageOverlay {
+    height: 100%;
+    transition: all ease-in-out 600ms;
+  }
+
+  /* Card - Description */
+  .cardContent {
+    width: 90%;
+    height: auto;
+
+    box-sizing: border-box;
+    padding: 0.5rem;
+    margin: 0;
+
+    list-style: none;
+  }
+
+  .cardContent li {
+    width: 100%;
+  }
+
+  .cardTitle {
+    color: rgb(93, 89, 89);
+
+    font-size: 0.9rem;
+    text-align: start;
+    font-family: "Orbitron", sans-serif;
+    font-weight: bold;
+
+    margin: 0;
+    padding: 0;
+  }
+
+  .cardSubtitle {
+    color: rgb(0, 0, 0);
+
+    font-size: 2rem;
+    font-family: "Roboto Slab", serif;
+    font-weight: bold;
+    text-align: start;
+
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Stars */
+  .stars {
+    width: 100%;
+    display: flex;
+  }
+
+  .starIcon {
+    color: rgb(213, 213, 31);
+    margin: 0 5px 0 0;
+  }
+
+  /* Description Text */
+  .description {
+    color: rgb(93, 89, 89);
+
+    font-size: 0.9rem;
+    text-align: start;
+    font-family: "Orbitron", sans-serif;
+    font-weight: bold;
+
+    margin: 0;
+    padding: 0 0 30px 0;
+
+    border-bottom: 1px dashed black;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .content {
+    width: 100%;
+    overflow: hidden;
+
+    margin: 1rem 0;
+  }
+
+  /* Content - Containers */
+  .viewport {
+    width: 200%;
+
+    display: flex;
+    justify-content: space-evenly;
+
+    overflow-x: hidden;
+  }
+
+  .viewport::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1500px) {
+  .content {
+    width: 100%;
+    max-width: 1450px;
+    overflow: hidden;
+
+    margin: 1rem 0;
+
+    box-sizing: border-box;
+  }
+}

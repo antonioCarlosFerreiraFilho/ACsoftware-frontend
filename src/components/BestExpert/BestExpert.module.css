@@ -170,7 +170,7 @@
 @media (min-width: 1500px) {
   /* Header */
   .Header {
-    padding-top: 0rem;
+    padding-top: 6rem;
   }
 
   .Container {
@@ -178,6 +178,6 @@
     max-width: 1390px;
     margin: 0 auto;
 
-    padding-bottom: 10rem;
+    padding-bottom: 4rem;
   }
 }

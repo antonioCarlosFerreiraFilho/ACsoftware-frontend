@@ -5,14 +5,19 @@ import "animate.css";
 import Home from "./pages/Home/Home";
 import Services from "./pages/Services/Services";
 import Footer from "./pages/Footer/Footer";
+import About from "./pages/About/About";
+// Components
+import Header from "./components/Header/Header";
 
 function App() {
   return (
     <>
       <BrowserRouter>
+        <Header />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/about" element={<About />} />
         </Routes>
         <Footer />
       </BrowserRouter>

@@ -49,14 +49,12 @@ const Header = () => {
           {/*-- Container Links --*/}
           <ul className={styles.Header_Container_burger_links}>
             <li>
-              <NavLink to="/#">Ìnicio</NavLink>
+              <NavLink to="/">Ìnicio</NavLink>
             </li>
             <li>
-              <NavLink>Sobre</NavLink>
+              <NavLink to="/about">Sobre</NavLink>
             </li>
-            <li>
-              <NavLink>Blog</NavLink>
-            </li>
+
             <li>
               <NavLink>Oraçamentos</NavLink>
             </li>
