@@ -1,6 +1,6 @@
 @media screen and (min-width: 358px) {
   .TechYourProject {
-    background-color: white;
+    background: linear-gradient(to bottom, rgb(245, 241, 241) 0%, #ffffff 100%);
 
     width: 100%;
     height: auto;

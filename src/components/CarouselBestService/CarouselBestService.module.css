@@ -6,7 +6,7 @@
     justify-content: center;
     align-items: center;
 
-    background: linear-gradient(to bottom, rgb(245, 241, 241) 0%, #ffffff 100%);
+    background-color: white;
   }
 
   .content {

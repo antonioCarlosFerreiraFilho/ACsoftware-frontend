@@ -24,12 +24,10 @@ const Home = () => {
       <section className={styles.Home_Container}>
         <div className={styles.Home_Container_Content}>
           <AboutEnterprise />
-
-          <CarouselBestService />
-
           <TechYourProject />
           <BestExpert />
           <FrequentlyQuestion />
+          <CarouselBestService />
         </div>
 
         <aside className={styles.Home_Container_ScrollBox}>

@@ -9,6 +9,7 @@ const About = () => {
     <main className={styles.About}>
       <section>
         <AboutBanner />
+        <InfoCustomers />
       </section>
     </main>
   );

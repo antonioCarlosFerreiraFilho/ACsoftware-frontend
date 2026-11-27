@@ -1,5 +1,6 @@
+// Css
 import styles from "./AboutBanner.module.css";
-
+// React
 import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
 import { IoIosArrowDown, IoIosArrowUp } from "react-icons/io";
@@ -140,92 +141,7 @@ const AboutBanner = () => {
             ))}
           </div>
         </div>
-
-        {/* Botão do formulário */}
-        <button
-          type="button"
-          className={styles.toggle}
-          onClick={toggleForm}
-          aria-expanded={formOpen}
-          aria-controls="about-banner-contact"
-        >
-          <span className={styles.toggleIcons} aria-hidden="true">
-            <IoIosArrowDown className={formOpen ? styles.arrowHidden : ""} />
-            <IoIosArrowUp className={!formOpen ? styles.arrowHidden : ""} />
-          </span>
-
-          <span>Contacte-me</span>
-        </button>
       </div>
-
-      {/* Formulário de contacto */}
-      <section
-        id="about-banner-contact"
-        className={`${styles.contactForm} ${formOpen ? styles.formOpen : ""}`}
-        aria-label="Formulário de contacto"
-      >
-        <div className={styles.formInner}>
-          <form onSubmit={handleSubmit}>
-            <div className={styles.fields}>
-              <input
-                type="text"
-                name="name"
-                placeholder="Nome Completo"
-                aria-label="Nome completo"
-                value={contact.name}
-                onChange={handleChange}
-                maxLength={20}
-              />
-
-              <div className={styles.fieldRow}>
-                <input
-                  type="tel"
-                  name="phone"
-                  placeholder="Seu numero"
-                  aria-label="Número de telefone"
-                  value={contact.phone}
-                  onChange={handleChange}
-                  maxLength={12}
-                />
-
-                <input
-                  type="text"
-                  name="location"
-                  placeholder="Localidade"
-                  aria-label="Localidade"
-                  value={contact.location}
-                  onChange={handleChange}
-                  maxLength={15}
-                />
-              </div>
-
-              <textarea
-                name="description"
-                placeholder="Serviço a ser resolvido"
-                aria-label="Descrição do serviço"
-                value={contact.description}
-                onChange={handleChange}
-                maxLength={140}
-              />
-            </div>
-
-            <div className={styles.submit}>
-              <input type="submit" value={"enviar"} />
-            </div>
-          </form>
-        </div>
-
-        {/* Mensagens de feedback 
-        {(error || message) && (
-          <div className={styles.feedback} role="status">
-            <MessageError
-              error={error || message}
-              type={error ? "error" : "success"}
-            />
-          </div>
-        )}
-          */}
-      </section>
     </section>
   );
 };
