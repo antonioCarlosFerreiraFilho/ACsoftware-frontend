@@ -9,6 +9,7 @@ import TechYourProject from "../../components/TechYourProject/TechYourProject";
 import BestExpert from "../../components/BestExpert/BestExpert";
 import FrequentlyQuestion from "../../components/FrequentlyQuestion/FrequentlyQuestion";
 import ScrollBox from "../../components/ScrollBox/ScrollBox";
+import InfoCustomers from "../../components/InfoCustomers/InfoCustomers";
 
 const Home = () => {
   return (
@@ -34,6 +35,8 @@ const Home = () => {
           <ScrollBox />
         </aside>
       </section>
+
+      <InfoCustomers />
     </main>
   );
 };

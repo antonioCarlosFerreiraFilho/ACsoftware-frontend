@@ -1,0 +1,323 @@
+.aboutProfessionals {
+  background-color: white;
+
+  width: 100%;
+  min-height: 100%;
+
+  background-image: url("/Banner/background_00.png");
+  background-position: left top;
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  padding-top: 3rem;
+}
+
+.container {
+  width: 100%;
+}
+
+.intro {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 2rem;
+}
+
+.introTitle {
+  width: 90%;
+}
+
+.introTitle p {
+  color: black;
+
+  font-family: "Kanit", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: 1px;
+  text-align: center;
+
+  margin: 0;
+}
+
+.introTitle h2 {
+  color: black;
+
+  font-family: "Abel", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+
+  margin: 0;
+}
+
+.introDescription {
+  width: 90%;
+}
+
+.introDescription p {
+  color: rgb(0, 0, 0);
+
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1px;
+  text-align: center;
+
+  margin: 2rem 0;
+}
+
+.content {
+  width: 100%;
+}
+
+.gallerySection {
+  width: 100%;
+}
+
+.gallery {
+  width: 100%;
+
+  padding: 1rem;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  position: relative;
+}
+
+.imageOne,
+.imageTwo,
+.imageThree {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  border-radius: 10px;
+}
+
+.imageOne {
+  background-image: url("/Banner/ban_01.jpg");
+
+  width: 320px;
+  height: 500px;
+
+  margin-bottom: 1rem;
+}
+
+.imageTwo {
+  background-image: url("/Banner/ban_02.jpg");
+
+  width: 320px;
+  height: 300px;
+
+  margin-bottom: 1rem;
+}
+
+.imageThree {
+  background-image: url("/Banner/ban_01.jpg");
+
+  width: 320px;
+  height: 250px;
+}
+
+.statistics {
+  width: 150px;
+  height: 200px;
+
+  position: absolute;
+  top: 29%;
+  right: 10px;
+
+  background-color: #00000090;
+  border-radius: 10px;
+}
+
+.statisticsList {
+  width: 100%;
+  height: 100%;
+
+  padding: 0.2rem;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  margin: 0;
+}
+
+.statistic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.statistic dt {
+  color: rgb(255, 255, 255);
+
+  font-size: 1rem;
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  text-align: center;
+
+  margin: 0;
+}
+
+.statistic dd {
+  color: rgb(255, 255, 255);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1px;
+
+  margin: 0;
+}
+
+.statistic dd span {
+  margin-left: 2px;
+}
+
+.separator {
+  width: 100%;
+  height: 1px;
+
+  background-color: rgb(255, 255, 255);
+
+  margin: 1rem 0;
+}
+
+.services {
+  width: 100%;
+}
+
+@media screen and (min-width: 500px) {
+  .introTitle {
+    width: 500px;
+  }
+
+  .introDescription {
+    width: 450px;
+  }
+
+  .gallerySection {
+    display: flex;
+    justify-content: center;
+  }
+
+  .gallery {
+    width: 95%;
+    max-width: 760px;
+    height: 600px;
+
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imageOne {
+    width: 50%;
+    height: 500px;
+
+    position: absolute;
+    left: 0;
+  }
+
+  .imageTwo {
+    width: 45%;
+    height: 300px;
+
+    position: absolute;
+    top: -10px;
+    right: 10px;
+  }
+
+  .imageThree {
+    width: 45%;
+    height: 250px;
+
+    position: absolute;
+    right: 0;
+    bottom: 30px;
+  }
+
+  .statistics {
+    top: 40%;
+    right: 33%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .content {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .gallerySection {
+    width: 45%;
+    justify-content: flex-end;
+  }
+
+  .services {
+    width: 45%;
+
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .intro {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 2rem;
+  }
+
+  .introTitle {
+    width: 450px;
+    margin-left: 30px;
+  }
+
+  .introTitle p {
+    font-size: 1.1rem;
+    text-align: start;
+  }
+
+  .introTitle h2 {
+    font-size: 2rem;
+    text-align: start;
+  }
+
+  .introDescription {
+    width: 50%;
+    max-width: 430px;
+    height: 100px;
+
+    margin: 0 0 6rem 0;
+
+    border-left: 3px solid orange;
+  }
+
+  .introDescription p {
+    font-size: 1.1rem;
+    text-align: start;
+
+    margin: 0.8rem 0 0 1rem;
+  }
+}

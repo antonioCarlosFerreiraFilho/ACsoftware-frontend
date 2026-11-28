@@ -1,0 +1,159 @@
+.services {
+  width: 100%;
+}
+
+.content {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 0 0 2rem;
+  box-sizing: border-box;
+}
+
+.serviceList {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.service {
+  width: 100%;
+  max-width: 430px;
+
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: 2rem;
+}
+
+.iconWrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.iconBackground {
+  width: 50px;
+  height: 50px;
+
+  background-color: rgb(236, 229, 229);
+  border-radius: 50%;
+}
+
+.icon {
+  color: black;
+  font-size: 2rem;
+
+  position: absolute;
+  top: 25px;
+  left: 9px;
+
+  z-index: 1;
+}
+
+.serviceInfo {
+  margin-left: 20px;
+}
+
+.serviceInfo h3 {
+  color: black;
+  font-family: sans-serif;
+  font-size: 1.7rem;
+  margin: 0;
+}
+
+.serviceInfo p {
+  color: black;
+
+  font-size: 1.1rem;
+  font-family: sans-serif;
+  line-height: 22px;
+  margin: 1rem 0 0;
+}
+
+/* Contacto */
+
+.contact {
+  width: 100%;
+}
+
+.contactContent {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 2rem;
+  box-sizing: border-box;
+}
+
+.contactButton a {
+  display: inline-block;
+
+  background-color: black;
+  color: white;
+
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.phoneContact {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 3rem;
+  font-style: normal;
+}
+
+.phoneImage img {
+  width: 50px;
+}
+
+.phoneInfo {
+  margin-left: 30px;
+}
+
+.phoneInfo a {
+  color: orange;
+
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  font-size: 1.5rem;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  margin: 0;
+}
+
+.phoneInfo p {
+  color: black;
+
+  font-size: 1.1rem;
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 300;
+  text-align: center;
+  font-style: normal;
+
+  margin: 0;
+}

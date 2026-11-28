@@ -1,2 +1,38 @@
 @media screen and (min-width: 358px) {
+  .About nav {
+    width: 100%;
+  }
+
+  .About nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .About nav {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+  }
+
+  .About nav ul {
+    width: 100%;
+    max-width: 2300px;
+    height: auto;
+
+    display: flex;
+  }
+
+  .About .About_container_CardIntro {
+    background-color: white;
+    width: 60%;
+    height: auto;
+  }
+
+  .About .About_container_ServicesInfo {
+    width: 40%;
+  }
 }

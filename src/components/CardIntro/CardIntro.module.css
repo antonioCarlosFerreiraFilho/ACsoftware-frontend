@@ -1,0 +1,539 @@
+.cardIntro {
+  padding: 3rem 0 5rem 0;
+}
+
+.content {
+  width: 100%;
+  height: auto;
+}
+
+/* Galeria de imagens */
+
+.gallery {
+  width: 100%;
+  height: 300px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+}
+
+.imageStack {
+  width: 90%;
+  height: 260px;
+
+  position: relative;
+}
+
+.primaryImage,
+.secondaryImage {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  position: absolute;
+}
+
+.primaryImage {
+  background-image: url("/Banner/ban_00.jpg");
+
+  width: 80%;
+  height: 210px;
+
+  top: 0;
+  right: 0;
+}
+
+.secondaryImage {
+  background-image: url("/Banner/ban_01.jpg");
+
+  width: 60%;
+  height: 140px;
+
+  bottom: 0;
+  left: 0;
+
+  border: 2px solid white;
+  border-radius: 0 5px 0 0;
+}
+
+.about {
+  width: 100%;
+
+  padding: 0 1rem 1rem;
+  box-sizing: border-box;
+}
+
+.eyebrow {
+  width: 61%;
+
+  color: orangered;
+
+  font-size: 1rem;
+  font-family: "Abel", sans-serif;
+  letter-spacing: 1px;
+  font-weight: bold;
+
+  padding-bottom: 0.25rem;
+  margin: 0;
+
+  border-bottom: 1px solid orange;
+}
+
+.title {
+  color: black;
+
+  font-size: 2rem;
+  font-family: "Abel", sans-serif;
+  font-weight: 600;
+
+  padding: 0.6rem 0 0.25rem;
+  margin: 0;
+}
+
+.title strong {
+  color: orangered;
+
+  font-size: 1.7rem;
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: bolder;
+
+  padding: 0.6rem 0 0.25rem;
+}
+
+.description {
+  color: rgb(108, 105, 104);
+
+  font-size: 1rem;
+  line-height: 24px;
+  font-family: sans-serif;
+
+  padding: 0.3rem 0;
+  margin: 0;
+}
+
+/* Lista de serviços */
+
+.services {
+  list-style: none;
+
+  margin: 0;
+  padding: 1rem 1rem 0 0;
+}
+
+.services li {
+  color: rgb(62, 60, 60);
+
+  font-size: 1rem;
+  font-family: sans-serif;
+  font-weight: 200;
+
+  padding-bottom: 0.5rem;
+}
+
+.services li::before {
+  content: "✓";
+
+  color: red;
+
+  font-size: 1.1rem;
+  margin-right: 5px;
+}
+
+/* Identificação do profissional */
+
+.professional {
+  padding-top: 2rem;
+}
+
+.professional {
+  width: 230px;
+
+  display: flex;
+  align-items: center;
+
+  border-right: 2px solid rgb(223, 218, 218);
+}
+
+.photo {
+  background-color: #eee;
+
+  width: 50px;
+  height: 50px;
+
+  object-fit: cover;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.professionalInfo h3 {
+  color: black;
+
+  font-size: 1.2rem;
+  font-family: "Abel", sans-serif;
+
+  margin: 0 0 0 10px;
+}
+
+.professionalInfo p {
+  color: black;
+
+  font-size: 1rem;
+  font-family: "Abel", sans-serif;
+
+  margin: 0 0 0 10px;
+}
+
+/* Ecrãs a partir de 500px */
+
+@media screen and (min-width: 500px) {
+  .gallery {
+    height: 450px;
+  }
+
+  .imageStack {
+    height: 380px;
+  }
+
+  .primaryImage {
+    width: 85%;
+    height: 310px;
+  }
+
+  .secondaryImage {
+    width: 70%;
+    height: 230px;
+  }
+}
+
+/* Ecrãs a partir de 700px */
+
+@media screen and (min-width: 700px) {
+  .gallery {
+    justify-content: flex-start;
+  }
+
+  .imageStack {
+    width: 80%;
+  }
+
+  .primaryImage {
+    width: 70%;
+    height: 350px;
+  }
+
+  .secondaryImage {
+    width: 50%;
+    height: 240px;
+  }
+
+  .about {
+    width: 90%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+/* Ecrãs a partir de 768px */
+
+@media screen and (min-width: 768px) {
+  .cardIntro {
+    width: 100%;
+    height: 650px;
+
+    padding-bottom: 45rem;
+    box-sizing: border-box;
+  }
+
+  .content {
+    width: 100%;
+    position: relative;
+  }
+
+  .gallery {
+    width: 80%;
+    height: 500px;
+
+    justify-content: flex-start;
+
+    position: absolute;
+    top: -70px;
+    left: 0;
+
+    z-index: 1;
+  }
+
+  .primaryImage {
+    width: 95%;
+    height: 400px;
+  }
+
+  .secondaryImage {
+    width: 50%;
+    height: 200px;
+
+    bottom: -150px;
+  }
+
+  .about {
+    background-color: white;
+
+    width: 60%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 1rem;
+    box-sizing: border-box;
+
+    position: absolute;
+    top: 30px;
+    right: 0;
+
+    z-index: 2;
+  }
+}
+
+/* Ecrãs a partir de 900px */
+
+@media screen and (min-width: 900px) {
+  .cardIntro {
+    height: 650px;
+
+    margin-bottom: 0;
+  }
+
+  .gallery {
+    height: 500px;
+  }
+
+  .primaryImage {
+    height: 450px;
+  }
+
+  .secondaryImage {
+    bottom: -190px;
+  }
+
+  .about {
+    width: 470px;
+  }
+}
+
+/* Animações */
+
+@media screen and (min-width: 1025px) {
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      clip-path: inset(45% 20% 45% 20%);
+    }
+
+    to {
+      opacity: 1;
+      clip-path: inset(0% 0% 0% 0%);
+    }
+  }
+
+  .gallery {
+    animation: appear 2s ease-in-out;
+    animation-timeline: view();
+    animation-range: cover 0% cover 50%;
+  }
+
+  .primaryImage {
+    width: 85%;
+    height: 450px;
+
+    animation: reveal 2s ease-in-out;
+
+    right: 40px;
+  }
+
+  .about {
+    width: 600px;
+  }
+}
+
+/* Ecrãs a partir de 1200px */
+
+@media screen and (min-width: 1200px) {
+  .cardIntro {
+    width: 100%;
+    height: 650px;
+
+    padding-top: 4rem;
+
+    margin-bottom: 0;
+
+    display: flex;
+    justify-content: center;
+  }
+
+  .content {
+    width: 90%;
+    max-width: 1200px;
+
+    position: relative;
+  }
+
+  .primaryImage {
+    width: 85%;
+    max-width: 600px;
+    height: 450px;
+
+    top: 0;
+    right: 40px;
+  }
+
+  .secondaryImage {
+    width: 400px;
+  }
+
+  .about {
+    width: 600px;
+  }
+}
+
+/* Ecrãs a partir de 1400px */
+
+@media screen and (min-width: 1400px) {
+  .cardIntro {
+    height: 750px;
+    padding-bottom: 50rem;
+  }
+
+  .eyebrow {
+    width: 61%;
+
+    font-size: 1.2rem;
+
+    border-bottom-width: 3px;
+  }
+
+  .title {
+    font-size: 3rem;
+  }
+
+  .title strong {
+    font-size: 3rem;
+  }
+
+  .description {
+    font-size: 1.2rem;
+  }
+
+  .services li {
+    font-size: 1.1rem;
+  }
+
+  .professional {
+    width: 330px;
+
+    border-right: 3px solid orange;
+  }
+
+  .photo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .professionalInfo h3 {
+    font-size: 1.3rem;
+  }
+
+  .professionalInfo p {
+    font-size: 1.1rem;
+  }
+
+  .primaryImage {
+    width: 85%;
+    height: 650px;
+    max-width: 600px;
+  }
+
+  .secondaryImage {
+    width: 440px;
+    bottom: -350px;
+    left: 10px;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .cardIntro {
+    height: 900px;
+
+    display: flex;
+    justify-content: flex-end;
+
+    padding-top: 7rem;
+  }
+
+  .content {
+    width: 90%;
+    max-width: 2000px;
+  }
+
+  .primaryImage {
+    width: 90%;
+    max-width: 600px;
+
+    top: -50px;
+    right: 130px;
+  }
+
+  .secondaryImage {
+    width: 400px;
+    left: 100px;
+    bottom: -390px;
+    left: 20px;
+  }
+
+  .about {
+    background-color: white;
+
+    width: 600px;
+    height: 800px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    padding: 1rem;
+    box-sizing: border-box;
+
+    position: absolute;
+    top: 0px;
+    right: 0;
+
+    z-index: 2;
+  }
+
+  /* Lista de serviços */
+
+  .services {
+    width: 100%;
+    min-height: 200px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    list-style: none;
+  }
+}
