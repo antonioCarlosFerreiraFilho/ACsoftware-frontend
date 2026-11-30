@@ -12,7 +12,6 @@ const services = [
 const CardIntro = () => {
   return (
     <section className={styles.cardIntro} aria-labelledby="card-intro-title">
-      {/*-- Stages --*/}
       <div className={styles.content}>
         <figure
           className={styles.gallery}
