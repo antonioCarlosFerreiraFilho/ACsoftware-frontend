@@ -4,9 +4,9 @@
   width: 100%;
   min-height: 100%;
 
-  background-image: url("/Banner/background_00.png");
+  background-image: url("/Banner/Tech.png");
   background-position: left top;
-  background-size: contain;
+  background-size: auto;
   background-repeat: no-repeat;
 
   padding-top: 3rem;
@@ -319,5 +319,16 @@
     text-align: start;
 
     margin: 0.8rem 0 0 1rem;
+  }
+}
+
+@media screen and (min-width: 1500px) {
+  .imageThree {
+    width: 45%;
+    height: 350px;
+
+    position: absolute;
+    right: -50px;
+    bottom: -60px;
   }
 }

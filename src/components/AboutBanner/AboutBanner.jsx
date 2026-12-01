@@ -16,13 +16,13 @@ const slides = [
     description: "Reparações Elétricas de Imediato",
   },
   {
-    image: "./Banner/ban_00.jpg",
+    image: "./Banner/ban_02.jpg",
     offer: "Instalação elétrica",
     title: "Manutenção preventiva",
     description: "Realizamos todo o tipo de serviços Elétricos",
   },
   {
-    image: "./Banner/ban_00.jpg",
+    image: "./Banner/ban_01.jpg",
     offer: "Eletricista residencial 24h",
     title: "Eletricista Certificado",
     description: "Reparações Elétricas",

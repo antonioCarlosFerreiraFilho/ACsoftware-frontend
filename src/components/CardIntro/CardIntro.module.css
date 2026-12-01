@@ -403,6 +403,8 @@
 
   .secondaryImage {
     width: 400px;
+
+    animation: appear 3s ease-in-out;
   }
 
   .about {

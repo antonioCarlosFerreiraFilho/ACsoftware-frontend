@@ -1,0 +1,173 @@
+.carouselServices {
+  width: 100%;
+
+  min-width: 358px;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+}
+
+.carouselServices_container {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carouselServices_viewport {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.carouselServices_track {
+  width: 630%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  transition: transform 2s ease-in-out;
+}
+
+.carouselServices_card {
+  position: relative;
+  width: 100%;
+  height: 400px;
+}
+
+.carouselServices_image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 240px;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carouselServices_image img {
+  width: 100%;
+  height: 84%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.carouselServices_info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.carouselServices_details {
+  color: #fff;
+  width: 95%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+}
+
+.carouselServices_title {
+  color: black;
+
+  width: fit-content;
+  padding-left: 10px;
+  border-left: 4px solid orange;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0rem;
+}
+
+.carouselServices_description {
+  color: black;
+
+  width: 88%;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  line-height: 20px;
+}
+
+.carouselServices_projectLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* 500px */
+
+@media screen and (min-width: 500px) {
+  .carouselServices_viewport {
+    height: 450px;
+  }
+
+  .carouselServices_image img {
+    height: 94%;
+  }
+
+  .carouselServices_info {
+    height: 195px;
+  }
+
+  .carouselServices_title {
+    border-left-width: 5px;
+    font-size: 1.6rem;
+  }
+
+  .carouselServices_description {
+    font-size: 1.2rem;
+  }
+}
+
+/* 700px */
+
+@media screen and (min-width: 700px) {
+  .carouselServices_container {
+    justify-content: center;
+  }
+
+  .carouselServices_card {
+    max-width: 570px;
+  }
+}
+
+/* 1440px */
+
+@media screen and (min-width: 1500px) {
+  .carouselServices {
+    max-width: 600px;
+
+    display: flex;
+    justify-content: end;
+  }
+
+  .carouselServices_container {
+    max-width: 600px;
+    display: flex;
+    align-items: start;
+  }
+}
+
+/* Acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+  .carouselServices_track {
+    transition: none;
+  }
+}

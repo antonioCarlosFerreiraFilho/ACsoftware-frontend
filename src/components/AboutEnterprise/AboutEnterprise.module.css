@@ -1,6 +1,28 @@
 @media screen and (min-width: 358px) {
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      clip-path: inset(45% 20% 45% 20%);
+    }
+
+    to {
+      opacity: 1;
+      clip-path: inset(0% 0% 0% 0%);
+    }
+  }
+
   .AboutEnterprise {
-    background-color: rgb(245, 241, 241);
+    background-color: white;
 
     width: 100%;
     height: auto;
@@ -12,8 +34,8 @@
     overflow: hidden;
   }
 
-  .AboutEnterprise section {
-    background-color: rgb(245, 241, 241);
+  .AboutEnterprise_sec {
+    background-color: white;
 
     width: 100%;
     height: auto;
@@ -28,7 +50,7 @@
   }
 
   /*-- Container  Images --*/
-  .AboutEnterprise section figure {
+  .AboutEnterprise_sec .AboutEnterprise_fig {
     width: 90%;
     height: 400px;
     position: relative;
@@ -46,6 +68,8 @@
     top: 0;
     box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
     z-index: 2;
+
+    animation: reveal 2s ease-in-out;
   }
 
   .AboutEnterprise_ContainerImg_First img {
@@ -72,6 +96,8 @@
     border-left: 5px solid rgb(245, 241, 241);
 
     z-index: 3;
+
+    animation: appear 3s ease-in-out;
   }
 
   .AboutEnterprise_ContainerImg_Last img {
@@ -82,7 +108,7 @@
   }
 
   /*-- Container Card --*/
-  .AboutEnterprise section article {
+  .AboutEnterprise_sec .AboutEnterprise_Art {
     width: 100%;
     height: auto;
 
@@ -91,13 +117,13 @@
   }
 
   /*-- Card Header --*/
-  .AboutEnterprise section article header {
+  .AboutEnterprise_sec .AboutEnterprise_Art header {
     width: 100%;
 
     margin: 2rem 0 2rem 0;
   }
 
-  .AboutEnterprise section article header span h1 {
+  .AboutEnterprise_sec .AboutEnterprise_Art header span h1 {
     color: rgb(210, 142, 17);
 
     font-size: 1.2rem;
@@ -108,7 +134,7 @@
     margin: 0;
   }
 
-  .AboutEnterprise section article header span h2 {
+  .AboutEnterprise_sec .AboutEnterprise_Art header span h2 {
     color: rgb(8, 8, 8);
 
     font-size: 2rem;
@@ -121,7 +147,7 @@
   }
 
   /*-- Card Content --*/
-  .AboutEnterprise section article ul {
+  .AboutEnterprise_sec .AboutEnterprise_Art ul {
     width: 100%;
     height: auto;
 
@@ -134,13 +160,13 @@
     margin: 0;
   }
 
-  .AboutEnterprise section article ul li {
+  .AboutEnterprise_sec .AboutEnterprise_Art ul li {
     list-style: none;
     padding: 0;
     margin: 1rem 0 0 0;
   }
 
-  .AboutEnterprise section article ul li p {
+  .AboutEnterprise_sec .AboutEnterprise_Art ul li p {
     color: rgb(106, 102, 102);
 
     font-size: 1.1rem;
@@ -152,18 +178,18 @@
   }
 
   /*-- Card Footer --*/
-  .AboutEnterprise section footer {
+  .AboutEnterprise_sec footer {
     width: 100%;
     height: 100%;
   }
 
-  .AboutEnterprise section footer nav {
+  .AboutEnterprise_sec footer nav {
     width: 100%;
 
     margin-top: 3rem;
   }
 
-  .AboutEnterprise section footer nav a {
+  .AboutEnterprise_sec footer nav a {
     background-color: rgb(223, 147, 7);
     color: white;
 
@@ -180,12 +206,12 @@
 }
 
 @media screen and (min-width: 500px) {
-  .AboutEnterprise section {
+  .AboutEnterprise_sec {
     max-width: 500px;
   }
 
   /*-- Container  Images --*/
-  .AboutEnterprise section figure {
+  .AboutEnterprise_sec .AboutEnterprise_fig {
     height: 550px;
   }
 
@@ -198,15 +224,19 @@
   .AboutEnterprise_ContainerImg_Last {
     height: 40%;
   }
+
+  .AboutEnterprise_sec aside {
+    margin-top: 1rem;
+  }
 }
 
 @media screen and (min-width: 768px) {
-  .AboutEnterprise section {
+  .AboutEnterprise_sec {
     max-width: 650px;
   }
 
   /*-- Container  Images --*/
-  .AboutEnterprise section figure {
+  .AboutEnterprise_sec .AboutEnterprise_fig {
     height: 700px;
   }
 
@@ -222,8 +252,8 @@
 }
 
 @media screen and (min-width: 950px) {
-  .AboutEnterprise section {
-    max-width: 90%;
+  .AboutEnterprise_sec {
+    max-width: 95%;
 
     display: flex;
     flex-direction: row;
@@ -232,8 +262,8 @@
   }
 
   /*-- Container  Images --*/
-  .AboutEnterprise section figure {
-    max-width: 48%;
+  .AboutEnterprise_sec .AboutEnterprise_fig {
+    max-width: 45%;
   }
 
   /*-- Image --*/
@@ -243,25 +273,26 @@
   }
 
   /*-- Container Card --*/
-  .AboutEnterprise section article {
+  .AboutEnterprise_sec .AboutEnterprise_Art {
     max-width: 50%;
     padding: 0rem 0.5rem 0.5rem 0.5rem;
   }
 
   /*-- Card Header --*/
-  .AboutEnterprise section article header {
+  .AboutEnterprise_sec .AboutEnterprise_Art header {
     margin: 0rem 0 2rem 0;
   }
 }
 
 @media screen and (min-width: 1200px) {
-  .AboutEnterprise section {
+  .AboutEnterprise_sec {
     max-width: 1150px;
   }
 
   /*-- Container Card --*/
-  .AboutEnterprise section article {
+  .AboutEnterprise_sec .AboutEnterprise_Art {
     max-width: 550px;
+
     padding: 0rem 0.5rem 0.5rem 0.5rem;
   }
 
@@ -329,13 +360,24 @@
 }
 
 @media screen and (min-width: 1400px) {
-  .AboutEnterprise section {
+  .AboutEnterprise_sec {
     max-width: 1200px;
   }
 }
 
 @media screen and (min-width: 1500px) {
-  .AboutEnterprise section {
+  .AboutEnterprise_sec {
     max-width: 1400px;
+  }
+
+  /*-- Container Card --*/
+  .AboutEnterprise_sec .AboutEnterprise_Art {
+    max-width: 580px;
+
+    padding: 0rem 0.5rem 0.5rem 0.5rem;
+  }
+
+  .AboutEnterprise_sec .AboutEnterprise_CarouselServices {
+    margin-top: 2rem;
   }
 }

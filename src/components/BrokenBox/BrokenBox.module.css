@@ -24,6 +24,10 @@
     border-bottom: 2px dashed rgb(203, 194, 194);
   }
 
+  .BrokenBox main article:last-child {
+    border: none;
+  }
+
   /* Form */
   .BrokenBox main article form {
     width: 100%;
