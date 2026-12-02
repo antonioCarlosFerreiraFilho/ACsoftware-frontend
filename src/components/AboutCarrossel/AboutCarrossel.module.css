@@ -1,0 +1,192 @@
+@media screen and (min-width: 358px) {
+  .AboutCarrossel {
+    background-color: transparent;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+  }
+
+  .AboutCarrossel_container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    padding: 4rem 0.5rem 0.5rem;
+    box-sizing: border-box;
+  }
+
+  .AboutCarrossel_background {
+    position: absolute;
+    top: 0px;
+    right: 0;
+    z-index: 1;
+
+    width: 90%;
+    height: 300px;
+
+    background-image: url("/Banner/ban_00.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+  .AboutCarrossel_carousel {
+    position: relative;
+    z-index: 2;
+
+    width: 95%;
+    height: auto;
+
+    overflow: hidden;
+    background-color: white;
+  }
+
+  .AboutCarrossel_viewport {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .AboutCarrossel_track {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+
+    width: 400%;
+
+    transition: transform 2s ease-in-out;
+  }
+
+  .AboutCarrossel_card {
+    width: 95%;
+    max-width: 330px;
+    padding: 0.5rem;
+    box-sizing: border-box;
+  }
+
+  .AboutCarrossel_cardHeader {
+    display: flex;
+    justify-content: space-between;
+
+    width: 100%;
+  }
+
+  .AboutCarrossel_authorImage {
+    position: relative;
+
+    flex-shrink: 0;
+
+    width: 45px;
+    height: 45px;
+
+    margin: 15px 0 0 15px;
+    border-radius: 50%;
+
+    background-image: url("/Banner/ban_00.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .AboutCarrossel_quoteIcon {
+    position: absolute;
+    color: orange;
+
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  .AboutCarrossel_opinion {
+    width: 220px;
+  }
+
+  .AboutCarrossel_company {
+    margin: 0;
+
+    color: orangered;
+
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1px;
+    text-align: right;
+  }
+
+  .AboutCarrossel_title {
+    color: black;
+
+    font-size: 1.4rem;
+    font-family: "Chakra Petch", sans-serif;
+    line-height: normal;
+    text-align: start;
+    margin: 0;
+  }
+
+  .AboutCarrossel_testimonial {
+    color: black;
+
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    line-height: 22px;
+    margin: 1rem 0 0 0;
+  }
+
+  .AboutCarrossel_testimonial p {
+    margin: 0;
+  }
+
+  .AboutCarrossel_author {
+    color: black;
+
+    display: block;
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    margin: 1rem 0 0 0;
+  }
+}
+
+/* 440px */
+
+@media screen and (min-width: 440px) {
+  .AboutCarrossel_carousel {
+    width: 90%;
+    max-width: 370px;
+  }
+
+  .AboutCarrossel_track {
+    width: 400%;
+  }
+
+  .AboutCarrossel_authorImage {
+    width: 55px;
+    height: 55px;
+
+    margin: 15px 0 0 15px;
+  }
+
+  .AboutCarrossel_quoteIcon {
+    font-size: 2.3rem;
+  }
+
+  .AboutCarrossel_opinion {
+    width: 220px;
+  }
+
+  .AboutCarrossel_testimonial {
+    font-size: 1.3rem;
+  }
+
+  .AboutCarrossel_author {
+    font-size: 1.2rem;
+  }
+}
+
+/* Acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+  .AboutCarrossel_track {
+    transition: none;
+  }
+}

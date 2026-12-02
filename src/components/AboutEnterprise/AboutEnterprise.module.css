@@ -22,7 +22,7 @@
   }
 
   .AboutEnterprise {
-    background-color: white;
+    background-color: transparent;
 
     width: 100%;
     height: auto;
@@ -35,7 +35,7 @@
   }
 
   .AboutEnterprise_sec {
-    background-color: white;
+    background-color: transparent;
 
     width: 100%;
     height: auto;

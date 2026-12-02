@@ -88,7 +88,7 @@
   font-size: 1.2rem;
   font-weight: 400;
   text-transform: uppercase;
-  margin: 0rem;
+  margin: 0;
 }
 
 .carouselServices_description {
@@ -161,6 +161,28 @@
     max-width: 600px;
     display: flex;
     align-items: start;
+  }
+
+  .carouselServices_card {
+    max-width: 570px;
+    height: 600px;
+  }
+
+  .carouselServices_image {
+    height: 300px;
+  }
+
+  .carouselServices_image img {
+    height: 100%;
+  }
+
+  .carouselServices_info {
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
   }
 }
 

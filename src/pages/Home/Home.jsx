@@ -10,7 +10,6 @@ import BestExpert from "../../components/BestExpert/BestExpert";
 import FrequentlyQuestion from "../../components/FrequentlyQuestion/FrequentlyQuestion";
 import ScrollBox from "../../components/ScrollBox/ScrollBox";
 import InfoCustomers from "../../components/InfoCustomers/InfoCustomers";
-import CarouselServices from "../../components/CarouselServices/CarouselServices";
 
 const Home = () => {
   return (

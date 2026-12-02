@@ -6,6 +6,7 @@ import Home from "./pages/Home/Home";
 import Services from "./pages/Services/Services";
 import Footer from "./pages/Footer/Footer";
 import About from "./pages/About/About";
+import Budget from "./pages/Budget/Budget";
 // Components
 import Header from "./components/Header/Header";
 
@@ -18,6 +19,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
           <Route path="/about" element={<About />} />
+          <Route path="/budget" element={<Budget />} />
         </Routes>
         <Footer />
       </BrowserRouter>

@@ -1,0 +1,304 @@
+/* 358px */
+
+@media screen and (min-width: 358px) {
+  .Service_container {
+    padding: 1rem;
+  }
+
+  .Service_article {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .Service_mainImage {
+    width: 100%;
+    max-height: 360px;
+    border-radius: 10px;
+  }
+
+  .Service_heading {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+
+    border-top: 2px solid orange;
+    border-radius: 10px;
+  }
+
+  .Service_metadata {
+    margin: 0.3rem 0 0;
+
+    color: rgb(176, 119, 13);
+
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: sans-serif;
+  }
+
+  .Service_title {
+    margin: 0.3rem 0 0;
+
+    color: black;
+
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1px;
+  }
+
+  .Service_description h2,
+  .Service_detailsHeader h2 {
+    margin: 2rem 0 0;
+
+    color: black;
+
+    font-size: 1.4rem;
+    font-weight: bold;
+    font-family: "Chakra Petch", sans-serif;
+  }
+
+  .Service_description p,
+  .Service_galleryDescription,
+  .Service_detailsHeader p {
+    margin: 1rem 0 0;
+
+    color: black;
+
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 22px;
+    font-family: sans-serif;
+  }
+
+  .Service_gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    margin-top: 1rem;
+  }
+
+  .Service_galleryImages img {
+    width: 100%;
+    height: 250px;
+
+    margin-bottom: 0.5rem;
+    border-radius: 10px;
+  }
+
+  .Service_galleryDescription {
+    margin-top: 1rem;
+  }
+
+  .Service_detailsHeader p {
+    margin: 1rem 0;
+  }
+
+  .Service_detailsImage {
+    width: 100%;
+    height: 300px;
+
+    border-radius: 20px;
+  }
+
+  .Service_detailsContent {
+    width: 100%;
+  }
+
+  .Service_list {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+  }
+
+  .Service_list li {
+    display: flex;
+    align-items: center;
+
+    padding-top: 1rem;
+
+    color: black;
+
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 22px;
+    font-family: sans-serif;
+  }
+
+  .Service_list li::before {
+    content: "🌟";
+
+    flex-shrink: 0;
+
+    width: 35px;
+    height: 35px;
+
+    margin-right: 5px;
+  }
+
+  /* Citação institucional */
+
+  .Service_quote {
+    width: 100%;
+    overflow: hidden;
+
+    margin-top: 2rem;
+    border-radius: 10px;
+
+    background-image: url("/ArticleImages/blog-quote-bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .Service_quoteOverlay {
+    padding: 0.5rem;
+    box-sizing: border-box;
+
+    background-color: #00000099;
+  }
+
+  .Service_quoteContent {
+    margin: 0;
+  }
+
+  .Service_quoteContent p {
+    width: 90%;
+    margin: 0;
+
+    color: white;
+
+    font-size: 1.5rem;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    line-height: 26px;
+  }
+
+  .Service_quoteAuthor {
+    width: 100%;
+  }
+
+  .Service_quoteAuthor cite {
+    display: block;
+
+    margin: 1rem 0;
+
+    color: white;
+
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    text-align: end;
+  }
+
+  .Service_comments {
+    width: 100%;
+  }
+}
+
+/* 500px */
+
+@media screen and (min-width: 500px) {
+  .Service_quoteOverlay {
+    padding: 1rem;
+  }
+
+  .Service_list li {
+    padding-top: 0;
+  }
+
+  .Service_list li::before {
+    width: 25px;
+    height: 25px;
+  }
+
+  .Service_list li {
+    font-size: 1.2rem;
+    margin: 0.8rem 0 0.5rem;
+  }
+}
+
+/* 700px */
+
+@media screen and (min-width: 700px) {
+  .Service_list li {
+    padding-top: 0.6rem;
+  }
+}
+
+/* 768px */
+
+@media screen and (min-width: 768px) {
+  .Service_galleryImages {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .Service_galleryImages img {
+    width: 360px;
+    height: 200px;
+  }
+}
+
+/* 800px */
+
+@media screen and (min-width: 800px) {
+  .Service_container {
+    display: flex;
+    justify-content: center;
+
+    padding: 1rem;
+  }
+
+  .Service_article {
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+  }
+}
+
+/* 1025px */
+
+@media screen and (min-width: 1025px) {
+  .Service_detailsContent {
+    display: flex;
+    justify-content: space-around;
+
+    width: 100%;
+  }
+
+  .Service_detailsImage {
+    width: 350px;
+    height: 350px;
+
+    margin-right: 10px;
+    border-radius: 20px;
+  }
+
+  .Service_galleryImages {
+    justify-content: space-between;
+  }
+
+  .Service_galleryImages img {
+    width: 340px;
+    height: 250px;
+  }
+}
+
+/* 1200px */
+
+@media screen and (min-width: 1200px) {
+  .Service_galleryImages {
+    justify-content: space-between;
+  }
+
+  .Service_galleryImages img {
+    width: 390px;
+    height: 250px;
+  }
+}

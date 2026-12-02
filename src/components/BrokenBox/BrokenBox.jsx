@@ -15,7 +15,7 @@ const BrokenBox = () => {
   return (
     <section className={styles.BrokenBox}>
       <main>
-        {/* Form Search */}
+        {/* Form Search 
         <article>
           <form>
             <label>
@@ -26,6 +26,7 @@ const BrokenBox = () => {
             </div>
           </form>
         </article>
+        */}
         {/* Categories */}
         <article>
           <h2>Categorias</h2>

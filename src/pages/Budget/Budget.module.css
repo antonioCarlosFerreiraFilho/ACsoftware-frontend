@@ -1,0 +1,36 @@
+.Budget {
+  width: 100%;
+  height: auto;
+
+  background-image: url("../../../public/Banner/Back_repeat.png");
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 600px auto;
+  background-color: white;
+}
+
+@media screen and (min-width: 1000px) {
+  .Budget_container_FormContact_AboutCarrossel {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .Budget_container_FormContact_AboutCarrossel aside {
+    width: 100%;
+    max-width: 1090px;
+
+    display: flex;
+    align-items: end;
+  }
+
+  .Budget_FormContact {
+    width: 50%;
+  }
+
+  .Budget_AboutCarrossel {
+    width: 50%;
+  }
+}
