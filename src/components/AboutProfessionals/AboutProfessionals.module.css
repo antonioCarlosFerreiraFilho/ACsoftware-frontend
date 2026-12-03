@@ -4,11 +4,6 @@
   width: 100%;
   min-height: 100%;
 
-  background-image: url("/Banner/background_02.png");
-  background-position: left top;
-  background-size: auto;
-  background-repeat: no-repeat;
-
   padding-top: 3rem;
 }
 

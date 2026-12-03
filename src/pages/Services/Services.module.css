@@ -2,7 +2,7 @@
   width: 100%;
   height: auto;
 
-  background-image: url("../../../public/Banner/Back_repeat.png");
+  background-image: url("/Banner/Back_repeat.png");
   background-repeat: repeat;
   background-position: top left;
   background-size: 600px auto;

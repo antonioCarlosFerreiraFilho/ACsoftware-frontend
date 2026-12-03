@@ -11,7 +11,7 @@ const CardServices = () => {
     <section className={styles.CardServices}>
       <main>
         <article className={styles.CardServices_Card}>
-          <NavLink>
+          <NavLink to="/service/12345">
             <figure>
               <img src="/Banner/ban_00.jpg" alt="Paisagem, Paris" />
             </figure>

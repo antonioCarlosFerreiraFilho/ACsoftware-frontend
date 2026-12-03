@@ -7,7 +7,7 @@
   }
 
   .BannerServices figure {
-    background-image: url("../../../public/Banner/ban_00.jpg");
+    background-image: url("/Banner/ban_00.jpg");
     background-size: cover;
     background-position: center;
 

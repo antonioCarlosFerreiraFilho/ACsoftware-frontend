@@ -1,0 +1,42 @@
+.ServiceId {
+  width: 100%;
+  height: auto;
+
+  background-image: url("/Banner/Back_repeat.png");
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 600px auto;
+  background-color: white;
+}
+
+.ServiceId_container {
+  width: 100%;
+  margin-top: 5rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ServiceId_container_Service_BrokenBox {
+  width: 100%;
+  max-width: 1600px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.ServiceId_container_Service_BrokenBox .ServiceId_container_BrokenBox {
+  display: none;
+}
+
+@media screen and (min-width: 1500px) {
+  .ServiceId_container_Service_BrokenBox .ServiceId_container_Service {
+    width: 60%;
+  }
+
+  .ServiceId_container_Service_BrokenBox .ServiceId_container_BrokenBox {
+    display: block;
+    width: 23%;
+    max-width: 350px;
+  }
+}

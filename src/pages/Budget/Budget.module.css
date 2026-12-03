@@ -2,7 +2,7 @@
   width: 100%;
   height: auto;
 
-  background-image: url("../../../public/Banner/Back_repeat.png");
+  background-image: url("/Banner/Back_repeat.png");
   background-repeat: repeat;
   background-position: top left;
   background-size: 600px auto;
@@ -16,6 +16,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
+
+    margin-top: 5rem;
   }
 
   .Budget_container_FormContact_AboutCarrossel aside {
@@ -32,5 +34,11 @@
 
   .Budget_AboutCarrossel {
     width: 50%;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .Budget_container_FormContact_AboutCarrossel aside {
+    max-width: 1300px;
   }
 }

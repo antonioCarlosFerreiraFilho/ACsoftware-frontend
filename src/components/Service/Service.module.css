@@ -3,6 +3,8 @@
 @media screen and (min-width: 358px) {
   .Service_container {
     padding: 1rem;
+
+    margin-top: 3rem;
   }
 
   .Service_article {
@@ -147,7 +149,7 @@
     margin-top: 2rem;
     border-radius: 10px;
 
-    background-image: url("/ArticleImages/blog-quote-bg.jpg");
+    background-image: url("/Banner/ban_00.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;

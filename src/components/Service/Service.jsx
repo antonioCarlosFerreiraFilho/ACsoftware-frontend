@@ -5,18 +5,18 @@ import { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 // Slices
-import { uploads } from "../../utils/config";
-import { getArticle } from "../../slices/articleSlice";
+//import { uploads } from "../../utils/config";
+//import { getArticle } from "../../slices/articleSlice";
 
 const Service = () => {
-  const { id } = useParams();
-  const dispatch = useDispatch();
+  //const { id } = useParams();
+  //const dispatch = useDispatch();
 
-  const { article } = useSelector((state) => state.article);
+  //const { article } = useSelector((state) => state.article);
 
-  useEffect(() => {
-    dispatch(getArticle(id));
-  }, [dispatch, id]);
+  //useEffect(() => {
+  //  dispatch(getArticle(id));
+  //}, [dispatch, id]);
 
   return (
     <main className={styles.Service}>
@@ -24,80 +24,83 @@ const Service = () => {
         <article className={styles.Service_article}>
           {/* Imagem principal e identificação do artigo */}
           <header className={styles.Service_header}>
-            {article.images?.[1] && (
-              <img
-                className={styles.Service_mainImage}
-                src={`${uploads}/Article/${article.images[1]}`}
-                alt={article.title2 || "Imagem do serviço"}
-              />
-            )}
+            <img
+              className={styles.Service_mainImage}
+              src="/Banner/ban_00.jpg"
+              alt="article"
+            />
 
             <div className={styles.Service_heading}>
               <p className={styles.Service_metadata}>
-                {article.data} / {article.category}
+                23 | 02 | 2026 / Segurança_Web
               </p>
 
-              <h1 className={styles.Service_title}>{article.title2}</h1>
+              <h1 className={styles.Service_title}>
+                Criptografia de ponta a ponta.
+              </h1>
             </div>
           </header>
 
           {/* Descrição do serviço */}
           <section className={styles.Service_description}>
-            <h2>{article.title3}</h2>
-            <p>{article.description2}</p>
+            <h2>Ate onde pode ir um Hacker ?</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet
+              itaque fugiat commodi. Blanditiis vel voluptatem animi iure minus
+              cupiditate, ipsum aut non sunt, tenetur veritatis quibusdam odio,
+              ab ex? Consectetur.
+            </p>
 
-            <h2>{article.title4}</h2>
-            <p>{article.description3}</p>
+            <h2>Testes de Intrussão.</h2>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia
+              accusantium quam nemo maiores? Iure eum deleniti, nobis tenetur
+              laudantium, neque porro dicta reprehenderit impedit quam
+              quibusdam, omnis qui sequi repellat?
+            </p>
           </section>
 
           {/* Galeria de imagens */}
           <section className={styles.Service_gallery}>
             <div className={styles.Service_galleryImages}>
-              {article.images?.[2] && (
-                <img
-                  src={`${uploads}/Article/${article.images[2]}`}
-                  alt={`Imagem ilustrativa de ${article.title2}`}
-                  loading="lazy"
-                />
-              )}
+              <img src="/Banner/ban_01.jpg" alt="Testes" loading="lazy" />
 
-              {article.images?.[3] && (
-                <img
-                  src={`${uploads}/Article/${article.images[3]}`}
-                  alt={`Detalhe do serviço ${article.title2}`}
-                  loading="lazy"
-                />
-              )}
+              <img src="/Banner/ban_02.jpg" alt="Testes" loading="lazy" />
             </div>
-
             <p className={styles.Service_galleryDescription}>
-              {article.description4}
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam
+              facilis, labore earum itaque doloribus aliquam doloremque magnam
+              rem animi temporibus tenetur quasi fuga? Corrupti consectetur
+              veniam vero, accusamus facilis libero?
             </p>
           </section>
 
           {/* Informações complementares e lista */}
           <section className={styles.Service_details}>
             <header className={styles.Service_detailsHeader}>
-              <h2>{article.title5}</h2>
-              <p>{article.description5}</p>
+              <h2>Saiba como se proteger.</h2>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Deserunt officia error inventore expedita quae? Minus nam culpa
+                voluptates sunt ullam alias quia architecto soluta corporis, ad
+                reiciendis hic. Eos, eligendi!
+              </p>
             </header>
 
             <div className={styles.Service_detailsContent}>
-              {article.images?.[4] && (
-                <img
-                  className={styles.Service_detailsImage}
-                  src={`${uploads}/Article/${article.images[4]}`}
-                  alt={`Imagem complementar de ${article.title2}`}
-                  loading="lazy"
-                />
-              )}
+              <img
+                className={styles.Service_detailsImage}
+                src="/Banner/ban_02.jpg"
+                alt="Testes"
+                loading="lazy"
+              />
 
               <ul className={styles.Service_list}>
-                {[article.list1, article.list2, article.list3, article.list4]
-                  .filter(Boolean)
-                  .map((item, index) => (
-                    <li key={`${index}-${item}`}>{item}</li>
-                  ))}
+                <li>Segurança</li>
+                <li>Criptografia</li>
+                <li>JWT</li>
+                <li>BcriptJS</li>
+                <li>Java</li>
               </ul>
             </div>
           </section>
@@ -115,7 +118,7 @@ const Service = () => {
                 </p>
 
                 <footer className={styles.Service_quoteAuthor}>
-                  <cite>Jehovah Perfecto - CEO</cite>
+                  <cite>Carlos Filho - CEO</cite>
                 </footer>
               </blockquote>
             </div>

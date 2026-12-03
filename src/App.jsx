@@ -4,6 +4,7 @@ import "animate.css";
 // Pages
 import Home from "./pages/Home/Home";
 import Services from "./pages/Services/Services";
+import ServiceId from "./pages/ServiceId/ServiceId";
 import Footer from "./pages/Footer/Footer";
 import About from "./pages/About/About";
 import Budget from "./pages/Budget/Budget";
@@ -18,6 +19,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/service/:id" element={<ServiceId />} />
           <Route path="/about" element={<About />} />
           <Route path="/budget" element={<Budget />} />
         </Routes>
