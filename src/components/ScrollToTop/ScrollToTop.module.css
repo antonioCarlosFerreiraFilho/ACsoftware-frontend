@@ -1,0 +1,61 @@
+.ScrollToTop_button {
+  position: fixed;
+
+  right: 2rem;
+  bottom: 2rem;
+
+  width: 50px;
+  height: 50px;
+
+  justify-content: center;
+  align-items: center;
+
+  background-color: rgb(188, 126, 11);
+  color: #ffffff;
+
+  border: none;
+  border-radius: 50%;
+
+  font-size: 1.8rem;
+
+  cursor: pointer;
+
+  z-index: 999;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover */
+
+.ScrollToTop_button:hover {
+  background-color: #222222;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Active */
+
+.ScrollToTop_button:active {
+  transform: translateY(0);
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+  .ScrollToTop_button {
+    right: 1rem;
+    bottom: 1rem;
+
+    width: 45px;
+    height: 45px;
+
+    font-size: 1.5rem;
+  }
+}

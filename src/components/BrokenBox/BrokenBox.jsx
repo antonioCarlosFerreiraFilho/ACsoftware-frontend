@@ -31,7 +31,7 @@ const BrokenBox = () => {
         <article>
           <h2>Categorias</h2>
           <nav>
-            <NavLink>Gallery Classic</NavLink>
+            <NavLink to="/service/1264">Gallery Classic</NavLink>
             <NavLink>Gallery Grid</NavLink>
             <NavLink>Gallery Masonry</NavLink>
             <NavLink>Gallery Alternative</NavLink>
@@ -46,7 +46,7 @@ const BrokenBox = () => {
         <article>
           <h2>Postagens Recentes</h2>
           <aside>
-            <NavLink>
+            <NavLink to="/service/473254">
               <figure>
                 <img src="/Banner/ban_01.jpg" alt="Recent Post" />
               </figure>

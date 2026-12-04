@@ -10,11 +10,15 @@ import About from "./pages/About/About";
 import Budget from "./pages/Budget/Budget";
 // Components
 import Header from "./components/Header/Header";
+import Loading from "./components/PageLoading/PageLoading";
+import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 
 function App() {
   return (
     <>
       <BrowserRouter>
+        <Loading />
+        <ScrollToTop />
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />

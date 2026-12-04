@@ -269,16 +269,15 @@
 @media screen and (min-width: 1025px) {
   .Service_detailsContent {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
 
     width: 100%;
   }
 
   .Service_detailsImage {
-    width: 350px;
+    width: 500px;
     height: 350px;
-
-    margin-right: 10px;
+    margin-right: 0px;
     border-radius: 20px;
   }
 
