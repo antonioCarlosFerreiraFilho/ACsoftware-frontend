@@ -22,7 +22,7 @@
   }
 
   .AboutEnterprise {
-    background-color: transparent;
+    background: linear-gradient(to bottom, #a7c7e729 0%, transparent 100%);
 
     width: 100%;
     height: auto;
@@ -379,5 +379,11 @@
 
   .AboutEnterprise_sec .AboutEnterprise_CarouselServices {
     margin-top: 2rem;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .AboutEnterprise {
+    background: transparent;
   }
 }

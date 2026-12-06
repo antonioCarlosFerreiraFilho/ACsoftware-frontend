@@ -23,7 +23,7 @@ const Budget = () => {
           </article>
         </aside>
       </section>
-      <section>
+      <section className={styles.Budget_AboutProfessionals}>
         <AboutProfessionals />
       </section>
       <section>

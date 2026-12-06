@@ -99,7 +99,8 @@
 
   .TechYourProject_Card ul li:hover {
     box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
-    transition: all ease-in-out 600ms;
+    border: 2px solid black;
+    transition: all ease-in-out 200ms;
   }
 
   .TechYourProject_Card ul li figure {
@@ -114,6 +115,14 @@
 
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
+    transition: all ease-in-out 600ms;
+    border: 1px solid rgb(252, 245, 232);
+  }
+
+  .TechYourProject_Card ul li:hover figure {
+    border: 1px solid rgb(14, 14, 14);
+    transition: all ease-in-out 600ms;
   }
 
   .TechYourProject_Card ul li figure:nth-child(1) {
