@@ -33,6 +33,7 @@ const AboutBanner = () => {
   //const dispatch = useDispatch();
   //const { error, loading, message } = useSelector((state) => state.contact);
 
+  // Stages
   const [currentSlide, setCurrentSlide] = useState(0);
   const [formOpen, setFormOpen] = useState(false);
 
