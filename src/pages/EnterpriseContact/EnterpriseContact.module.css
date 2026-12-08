@@ -1,0 +1,61 @@
+.EnterpriseContact {
+  width: 100%;
+  height: auto;
+
+  background-image: url("/Banner/Back_repeat.png");
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 600px auto;
+}
+
+@media screen and (min-width: 358px) {
+  .EnterpriseContact nav {
+    width: 100%;
+  }
+
+  .EnterpriseContact nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .EnterpriseContact_CardIntro {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1500px) {
+  .EnterpriseContact nav {
+    display: flex;
+
+    justify-content: center;
+  }
+
+  .EnterpriseContact nav ul {
+    width: 100%;
+    max-width: 2300px;
+    height: auto;
+
+    display: flex;
+  }
+
+  .EnterpriseContact_EnterpriseContactForm {
+    width: 40%;
+    height: auto;
+  }
+
+  .EnterpriseContact_ServicesInfo {
+    width: 60%;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .EnterpriseContact_ServicesInfo {
+    display: none;
+  }
+
+  .EnterpriseContact_CardIntro {
+    display: block;
+    width: 60%;
+  }
+}

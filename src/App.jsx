@@ -8,6 +8,7 @@ import ServiceId from "./pages/ServiceId/ServiceId";
 import Footer from "./pages/Footer/Footer";
 import About from "./pages/About/About";
 import Budget from "./pages/Budget/Budget";
+import EnterpriseContact from "./pages/EnterpriseContact/EnterpriseContact";
 // Components
 import Header from "./components/Header/Header";
 import Loading from "./components/PageLoading/PageLoading";
@@ -26,6 +27,7 @@ function App() {
           <Route path="/service/:id" element={<ServiceId />} />
           <Route path="/about" element={<About />} />
           <Route path="/budget" element={<Budget />} />
+          <Route path="/contact" element={<EnterpriseContact />} />
         </Routes>
         <Footer />
       </BrowserRouter>
