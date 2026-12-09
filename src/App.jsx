@@ -18,8 +18,8 @@ function App() {
   return (
     <>
       <BrowserRouter>
-        <Loading />
         <ScrollToTop />
+        <Loading />
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />
