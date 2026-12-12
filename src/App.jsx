@@ -9,7 +9,7 @@ import Footer from "./pages/Footer/Footer";
 import About from "./pages/About/About";
 import Budget from "./pages/Budget/Budget";
 import EnterpriseContact from "./pages/EnterpriseContact/EnterpriseContact";
-// Componentss
+// Components
 import Header from "./components/Header/Header";
 import Loading from "./components/PageLoading/PageLoading";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
