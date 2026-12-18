@@ -1,10 +1,10 @@
 import { configureStore } from "@reduxjs/toolkit";
 
-// SLICES
-import bannerSlice from "./slices/bannerSlice";
+// AllSlice
+import AllSlice from "./slices/AllSlice";
 
 export const store = configureStore({
   reducer: {
-    banner: bannerSlice,
+    dataSlice: AllSlice,
   },
 });

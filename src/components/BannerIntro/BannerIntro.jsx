@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 //redux
 import { useSelector, useDispatch } from "react-redux";
 //Slice
-import { showBanner } from "../../slices/bannerSlice";
+import { BannerService } from "../../slices/AllSlice";
 // Components
 import FastQuote from "../FastQuote/FastQuote";
 
@@ -14,7 +14,7 @@ const BannerIntro = () => {
   // Redux
   const dispatch = useDispatch();
   // Slices
-  const { banner, loading } = useSelector((state) => state.banner);
+  const { banner, loading } = useSelector((state) => state.dataSlice);
   const [activeIndex, setActiveIndex] = useState(0);
 
   // Banner Scrool
@@ -30,7 +30,7 @@ const BannerIntro = () => {
 
   // Rederizando
   useEffect(() => {
-    dispatch(showBanner());
+    dispatch(BannerService());
   }, [dispatch]);
 
   return (
