@@ -35,7 +35,7 @@ const ServicesInfo = async () => {
   const config = requestConfig("GET");
 
   try {
-    const res = await fetch(api, config)
+    const res = await fetch(api + "/ServicesInfo", config)
       .then((res) => res.json())
       .catch((err) => err);
 
@@ -123,6 +123,7 @@ const CategoriesServices = async () => {
 const AllService = {
   BannerService,
   CarouselService,
+  ServicesInfo,
 };
 
 export default AllService;
