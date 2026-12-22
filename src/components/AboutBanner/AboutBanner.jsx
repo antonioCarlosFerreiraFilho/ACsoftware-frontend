@@ -4,9 +4,6 @@ import styles from "./AboutBanner.module.css";
 import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
 import { IoIosArrowDown, IoIosArrowUp } from "react-icons/io";
-//import { newContact, reset } from "../../slices/contactSlice";
-//import MessageError from "../MessageError/MessageError";
-//import { useDispatch, useSelector } from "react-redux";
 
 const slides = [
   {
