@@ -1,13 +1,22 @@
+// Css
+import styles from "./CarouselBestService.module.css";
+// Icons
 import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
 import { FaStar } from "react-icons/fa";
-
-import styles from "./CarouselBestService.module.css";
+// Redux
+import { useSelector, useDispatch } from "react-redux";
+// Slice
+import { fetchCarouselBestService } from "../../slices/AllSlice";
 
 const CarouselBestService = () => {
+  // Redux
+  const dispatch = useDispatch();
+  const { carouselBestService } = useSelector((state) => state.dataSlice);
+
+  // Scroll Carousel
   const cardsRef = useRef([]);
   const [currentIndex, setCurrentIndex] = useState(0);
-
   useEffect(() => {
     let interval;
 
@@ -31,32 +40,10 @@ const CarouselBestService = () => {
     };
   }, []);
 
-  const services = [
-    {
-      country: "França",
-      city: "Paris",
-      image: "./Banner/ban_02.jpg",
-      alt: "Paris, França",
-    },
-    {
-      country: "Itália",
-      city: "Roma",
-      image: "./Banner/ban_01.jpg",
-      alt: "Roma, Itália",
-    },
-    {
-      country: "Japão",
-      city: "Tokyo",
-      image: "./Banner/ban_02.jpg",
-      alt: "Tokyo, Japão",
-    },
-    {
-      country: "Brasil",
-      city: "Rio de Janeiro",
-      image: "./Banner/ban_00.jpg",
-      alt: "Rio de Janeiro, Brasil",
-    },
-  ];
+  // Fetch Services
+  useEffect(() => {
+    dispatch(fetchCarouselBestService());
+  }, [dispatch]);
 
   return (
     <main>
@@ -69,26 +56,26 @@ const CarouselBestService = () => {
                 transform: `translateX(-${currentIndex * 25}%)`,
               }}
             >
-              {services.map((service, index) => (
+              {carouselBestService.map((service, index) => (
                 <NavLink
-                  key={`${service.country}-${service.city}`}
+                  key={service.id}
                   ref={(element) => {
                     cardsRef.current[index] = element;
                   }}
                   className={styles.card}
                 >
                   <figure className={styles.imageContainer}>
-                    <img src={service.image} alt={service.alt} />
+                    <img src={service.cover} alt={service.alt} />
                     <div className={styles.imageOverlay} />
                   </figure>
 
                   <ul className={styles.cardContent}>
                     <li>
-                      <h1 className={styles.cardTitle}>{service.country}</h1>
+                      <h1 className={styles.cardTitle}>{service.category}</h1>
                     </li>
 
                     <li>
-                      <h2 className={styles.cardSubtitle}>{service.city}</h2>
+                      <h2 className={styles.cardSubtitle}>{service.title}</h2>
                     </li>
 
                     <li className={styles.stars}>
@@ -99,9 +86,7 @@ const CarouselBestService = () => {
 
                     <li>
                       <p className={styles.description}>
-                        Lorem ipsum dolor sit amet consectetur, adipisicing
-                        elit. Corrupti veniam incidunt ipsam aliquam molestias
-                        sint.
+                        {service.description}
                       </p>
                     </li>
                   </ul>

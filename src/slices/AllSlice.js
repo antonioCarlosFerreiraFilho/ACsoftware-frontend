@@ -3,7 +3,8 @@ import AllService from "../services/AllService";
 
 const initialState = {
   banner: [],
-  CarouselService: [],
+  carouselServices: [],
+  carouselBestService: [],
 };
 
 // BannerService
@@ -16,10 +17,19 @@ export const BannerService = createAsyncThunk(
 );
 
 // CarouselService
-export const CarouselService = createAsyncThunk(
+export const fetchCarouselService = createAsyncThunk(
   "carousel/service",
   async (thunkAPI) => {
     const data = await AllService.CarouselService();
+    return data;
+  },
+);
+
+// CarouselBestService
+export const fetchCarouselBestService = createAsyncThunk(
+  "service/info",
+  async (thunkAPI) => {
+    const data = await AllService.CarouselBestService();
     return data;
   },
 );
@@ -49,15 +59,26 @@ export const AllSlice = createSlice({
         state.banner = action.payload;
       })
       // CarouselService
-      .addCase(CarouselService.pending, (state) => {
+      .addCase(fetchCarouselService.pending, (state) => {
         state.loading = true;
         state.errors = false;
       })
-      .addCase(CarouselService.fulfilled, (state, action) => {
+      .addCase(fetchCarouselService.fulfilled, (state, action) => {
         state.loading = false;
         state.success = true;
         state.errors = null;
-        state.CarouselService = action.payload;
+        state.carouselServices = action.payload;
+      })
+      // CarouselService
+      .addCase(fetchCarouselBestService.pending, (state) => {
+        state.loading = true;
+        state.errors = false;
+      })
+      .addCase(fetchCarouselBestService.fulfilled, (state, action) => {
+        state.loading = false;
+        state.success = true;
+        state.errors = null;
+        state.carouselBestService = action.payload;
       });
   },
 });

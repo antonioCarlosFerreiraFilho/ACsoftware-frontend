@@ -30,12 +30,12 @@ const CarouselService = async () => {
   }
 };
 
-// ServicesInfo
-const ServicesInfo = async () => {
+// CarouselBestService
+const CarouselBestService = async () => {
   const config = requestConfig("GET");
 
   try {
-    const res = await fetch(api + "/ServicesInfo", config)
+    const res = await fetch(api + "/CarouselBestService", config)
       .then((res) => res.json())
       .catch((err) => err);
 
@@ -123,7 +123,7 @@ const CategoriesServices = async () => {
 const AllService = {
   BannerService,
   CarouselService,
-  ServicesInfo,
+  CarouselBestService,
 };
 
 export default AllService;

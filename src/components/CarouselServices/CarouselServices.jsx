@@ -1,64 +1,47 @@
-import { useEffect, useState } from "react";
-import { NavLink } from "react-router-dom";
-import { IoIosArrowForward } from "react-icons/io";
-
+// CSS
 import styles from "./CarouselServices.module.css";
-
-const services = [
-  {
-    title: "Quem Somos",
-    description:
-      "Conheça melhor a nossa equipa e descubra o que nos diferencia.",
-    image: "./Banner/ban_00.jpg",
-    to: "/About",
-  },
-  {
-    title: "Instalações Elétricas",
-    description:
-      "Soluções completas para instalações elétricas residenciais e comerciais.",
-    image: "./Banner/ban_01.jpg",
-    to: "/Services",
-  },
-  {
-    title: "Manutenção",
-    description: "Serviços de manutenção para garantir segurança e eficiência.",
-    image: "./Banner/ban_02.jpg",
-    to: "/Services",
-  },
-  {
-    title: "Reparações",
-    description:
-      "Resolvemos problemas elétricos com profissionalismo e rapidez.",
-    image: "./Banner/ban_00.jpg",
-    to: "/Services",
-  },
-  {
-    title: "Os Nossos Projetos",
-    description: "Descubra alguns dos trabalhos e projetos que realizamos.",
-    image: "./Banner/ban_01.jpg",
-    to: null,
-  },
-  {
-    title: "Entre em Contacto",
-    description: "Tem alguma questão? Entre em contacto connosco.",
-    image: "./Banner/ban_02.jpg",
-    to: null,
-  },
-];
+// React
+import { useEffect, useState } from "react";
+// Router
+import { NavLink } from "react-router-dom";
+// Icons
+import { IoIosArrowForward } from "react-icons/io";
+// Redux
+import { useSelector, useDispatch } from "react-redux";
+// Slice
+import { fetchCarouselService } from "../../slices/AllSlice";
 
 const CarouselServices = () => {
+  // Redux
+  const dispatch = useDispatch();
+
+  const { carouselServices } = useSelector((state) => state.dataSlice);
+
+  // Carousel Index
   const [currentIndex, setCurrentIndex] = useState(0);
 
+  // Fetch Services
   useEffect(() => {
+    dispatch(fetchCarouselService());
+  }, [dispatch]);
+
+  // Carousel Scroll
+  useEffect(() => {
+    const totalServices = carouselServices.length;
+
+    if (totalServices <= 1) {
+      setCurrentIndex(0);
+      return;
+    }
+
     const interval = setInterval(() => {
-      setCurrentIndex((previousIndex) =>
-        previousIndex >= services.length - 1 ? 0 : previousIndex + 1,
-      );
+      setCurrentIndex((previousIndex) => (previousIndex + 1) % totalServices);
     }, 6000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [carouselServices.length]);
 
+  // Scroll Top
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
@@ -78,15 +61,15 @@ const CarouselServices = () => {
             }}
             aria-live="off"
           >
-            {services.map((service, index) => (
+            {carouselServices.map((service, index) => (
               <article
                 className={styles.carouselServices_card}
-                key={`${service.title}-${index}`}
+                key={service.id}
               >
                 <figure className={styles.carouselServices_image}>
                   <img
-                    src={service.image}
-                    alt=""
+                    src={service.cover}
+                    alt={service.title}
                     loading={index === 0 ? "eager" : "lazy"}
                   />
                 </figure>
